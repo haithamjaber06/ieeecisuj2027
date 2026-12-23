@@ -1,0 +1,24 @@
+/* Design tokens: the only place where colors and fonts are defined.
+   Components use var(--name) and never hard-code a color or font. */
+:root {
+  /* Colors */
+  --bg: #050508; /* page background */
+  --panel: #0c0c14; /* raised panels */
+  --ink: #ffffff; /* main text */
+  --muted: #a0a8b8; /* secondary text */
+  --blue: #2cabe2; /* primary blue */
+  --sky: #4fc3f7; /* light blue: buttons, hover, focus */
+  --deep: #1a4b7a; /* outline blue */
+  --rule: #14222f; /* lines and borders */
+  --live: #00e5a0; /* accent green */
+  --on-sky: #04121a; /* text on light blue */
+
+  /* Fonts: loaded in app/layout.jsx */
+  --display: var(--font-bebas), "Arial Narrow", Impact, sans-serif;
+  --body: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Space at the left and right of the page */
+  --gutter: clamp(16px, 4vw, 64px);
+
+  color-scheme: dark;
+}
