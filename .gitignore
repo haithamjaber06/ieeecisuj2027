@@ -1,0 +1,25 @@
+# Local only: project notes, prototype and private form data
+/CLAUDE.md
+/docs/
+/prototype/
+/content-source/
+/.claude/
+
+# Dependencies and build output
+node_modules/
+/.next/
+/out/
+/.lighthouseci/
+next-env.d.ts
+
+# Secrets
+.env*
+
+# Logs and system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Python (import script)
+__pycache__/
+.venv/
