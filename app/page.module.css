@@ -1,0 +1,18 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  min-height: 100svh;
+}
+
+.title {
+  font-family: var(--display);
+  font-size: clamp(64px, 14vw, 168px);
+  font-weight: 400;
+  line-height: 0.88;
+}
+
+.title span {
+  color: var(--blue);
+}

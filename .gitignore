@@ -10,6 +10,7 @@ node_modules/
 /.next/
 /out/
 /.lighthouseci/
+/lighthouse-report/
 next-env.d.ts
 
 # Secrets

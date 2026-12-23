@@ -1,0 +1,9 @@
+# Settings for Cloudflare Pages.
+
+# BEFORE LAUNCH: delete the next two lines. They hide the unfinished site from Google.
+/*
+  X-Robots-Tag: noindex
+
+# These file names change on every build, so browsers can keep them for a year.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
