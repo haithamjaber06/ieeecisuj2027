@@ -1,0 +1,6 @@
+.section[data-offscreen],
+.section[data-offscreen] *,
+.section[data-offscreen] *::before,
+.section[data-offscreen] *::after {
+  animation-play-state: paused !important;
+}

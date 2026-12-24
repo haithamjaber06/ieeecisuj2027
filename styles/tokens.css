@@ -12,6 +12,8 @@
   --rule: #14222f; /* lines and borders */
   --live: #00e5a0; /* accent green */
   --on-sky: #04121a; /* text on light blue */
+  --blue-dark: #0f4f78; /* dots on blue photo placeholders */
+  --photo-bg: #0c1424; /* behind photos and placeholders */
 
   /* Fonts: loaded in app/layout.jsx */
   --display: var(--font-bebas), "Arial Narrow", Impact, sans-serif;

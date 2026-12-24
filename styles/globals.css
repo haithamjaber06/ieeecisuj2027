@@ -95,6 +95,16 @@ main:focus {
   color: var(--sky);
 }
 
+/* Text for screen readers only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* Buttons: class "btn" plus "btn-sky" (filled) or "btn-ghost" (outline) */
 .btn {
   display: inline-flex;

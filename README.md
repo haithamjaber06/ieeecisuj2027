@@ -27,6 +27,7 @@ On Windows, a local build of the site shows a few 404 messages for `__PAGE__.txt
 | `app/` | The pages |
 | `components/` | The parts pages are made of, one folder each |
 | `content/` | All the text and people on the site |
+| `hooks/` | Shared behaviour, such as knowing when something is on screen |
 | `lib/` | Loads the content for the pages |
 | `styles/` | `tokens.css` (colors and fonts) and `globals.css` (shared styles) |
 | `public/` | Logos and other files served as they are |
@@ -51,7 +52,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 | `stats.json` | The numbers on Home |
 | `chip.json` | The chip section on Home |
 
-- `photo` and `logo` are file names. Leave them as `""` to show a placeholder.
+- `photo` and `logo` are file names. Leave them as `""` to show a placeholder. If a file is missing, the build prints a warning and the site shows the placeholder.
 - `width` and `height` are the image's size in pixels.
 - People are shown by `order`, lowest first.
 - A leader or star with a wrong team `id` stops the build and tells you which file to fix.
