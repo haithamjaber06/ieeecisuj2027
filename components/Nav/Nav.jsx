@@ -61,6 +61,12 @@ export default function Nav() {
               </Link>
             </li>
           ))}
+          {/* Phones only: the button in the bar is hidden there. */}
+          <li className={styles.joinItem}>
+            <Link className="btn btn-sky" href="/join" onClick={close}>
+              Join the chapter
+            </Link>
+          </li>
         </ul>
         {/* Goes to the badge on the Team page once the badge is built. */}
         <Link className={`btn btn-sky ${styles.join}`} href="/join">
