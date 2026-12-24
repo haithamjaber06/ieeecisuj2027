@@ -23,9 +23,36 @@ The website of IEEE CIS UJ, the IEEE Computational Intelligence Society student 
 | Folder | What's inside |
 |---|---|
 | `app/` | The pages |
+| `components/` | The parts pages are made of, one folder each |
+| `content/` | All the text and people on the site |
+| `lib/` | Loads the content for the pages |
 | `styles/` | `tokens.css` (colors and fonts) and `globals.css` (shared styles) |
 | `public/` | Logos and other files served as they are |
 | `.github/` | The automatic checks |
+
+## Edit the content
+
+Change the files in `content/`, not the code. **What's there now is sample content** until the real content is imported.
+
+| File | What it holds |
+|---|---|
+| `site.json` | Email, year, social links, join form settings. An empty link hides its icon |
+| `people.json` | Committee and leaders. `group` is `committee` or `leader`; leaders also need a `team` |
+| `teams.json` | The seven teams. Other files use a team's `id` |
+| `stars.json` | Stars of the Month. An empty `people` list hides the section |
+| `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |
+| `honours.json` | Award cards. `raised` marks the centre card |
+| `partners.json` | `type` is `main` or `expo`. `featured` shows an Expo partner in the grid |
+| `workshops.json` | Workshops, oldest first |
+| `moments.json` | Team photos, newest first |
+| `faq.json` | `category` is `General`, `Membership`, `Events` or `Technical` |
+| `stats.json` | The numbers on Home |
+| `chip.json` | The chip section on Home |
+
+- `photo` and `logo` are file names. Leave them as `""` to show a placeholder.
+- `width` and `height` are the image's size in pixels.
+- People are shown by `order`, lowest first.
+- A leader or star with a wrong team `id` stops the build and tells you which file to fix.
 
 ## Make a change
 

@@ -3,7 +3,7 @@
   flex-direction: column;
   justify-content: center;
   gap: 20px;
-  min-height: 100svh;
+  min-height: 70svh;
 }
 
 .title {

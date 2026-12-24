@@ -1,0 +1,24 @@
+.footer {
+  margin-top: 110px;
+  padding: 24px 0 40px;
+  border-top: 4px solid var(--ink);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.footer .note {
+  color: var(--muted);
+  font-size: 11px;
+}

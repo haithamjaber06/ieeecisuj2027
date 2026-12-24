@@ -1,0 +1,44 @@
+[
+  {
+    "id": "committee",
+    "name": "Committee",
+    "description": "The lid that holds it all together and keeps things cool under load.",
+    "order": 1
+  },
+  {
+    "id": "technical",
+    "name": "Technical team",
+    "description": "Engineering intelligent solutions. The cores that do the heavy lifting: real-world ML projects and the tech behind every workshop.",
+    "order": 2
+  },
+  {
+    "id": "research",
+    "name": "Research team",
+    "description": "Pushing the boundaries of knowledge. High-bandwidth memory for the chapter: papers, competitions and the AI Research Contest.",
+    "order": 3
+  },
+  {
+    "id": "event-management",
+    "name": "Event management team",
+    "description": "Crafting unforgettable experiences. The interposer wires every part together, the way events connect speakers, members and ideas, from AI Week to the Iftar.",
+    "order": 4
+  },
+  {
+    "id": "social-media",
+    "name": "Social media team",
+    "description": "Telling our story to the world. Every signal in and out of the chip, carrying the chapter’s voice across Instagram, LinkedIn and beyond.",
+    "order": 5
+  },
+  {
+    "id": "member-development",
+    "name": "Member development team",
+    "description": "Growing the next generation. The foundation everything is built on: helping every member find their place, learn and lead.",
+    "order": 6
+  },
+  {
+    "id": "website",
+    "name": "Website team",
+    "description": "Building the chapter’s home online. The socket everything plugs into: the website that brings our teams, events and members together, and opens the door for new ones.",
+    "order": 7
+  }
+]

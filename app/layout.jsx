@@ -1,4 +1,8 @@
 import { Bebas_Neue, Inter } from "next/font/google";
+import Eid from "@/components/Eid/Eid";
+import Footer from "@/components/Footer/Footer";
+import Nav from "@/components/Nav/Nav";
+import { pageMetadata, SITE_NAME } from "@/lib/metadata";
 import "@/styles/tokens.css";
 import "@/styles/globals.css";
 
@@ -16,15 +20,13 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const title = "IEEE CIS UJ";
-const description =
-  "The IEEE Computational Intelligence Society student chapter at the University of Jordan. We teach AI and related skills.";
-
 export const metadata = {
+  ...pageMetadata({
+    description:
+      "The IEEE Computational Intelligence Society student chapter at the University of Jordan. We teach AI and related skills.",
+  }),
   metadataBase: new URL("https://ieeecis-uj.org"),
-  title: { default: title, template: `%s | ${title}` },
-  description,
-  openGraph: { title, description, siteName: title, type: "website", locale: "en_US" },
+  title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
 };
 
 export const viewport = { themeColor: "#050508" };
@@ -32,7 +34,17 @@ export const viewport = { themeColor: "#050508" };
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${bebas.variable} ${inter.variable}`} data-scroll-behavior="smooth">
-      <body>{children}</body>
+      <body>
+        <a className="btn btn-sky skip" href="#content">
+          Skip to content
+        </a>
+        <Nav />
+        <main id="content" tabIndex={-1}>
+          {children}
+        </main>
+        <Footer />
+        <Eid />
+      </body>
     </html>
   );
 }

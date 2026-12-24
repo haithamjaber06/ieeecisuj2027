@@ -1,0 +1,86 @@
+[
+  {
+    "name": "SmartCell",
+    "type": "main",
+    "category": "Technology partner",
+    "text": "Telecommunications & infrastructure solutions. 550+ experts, since 2009.",
+    "featured": false,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "The Hope",
+    "type": "main",
+    "category": "Skill development partner",
+    "text": "Empowering professional & academic skills. 100+ programs, 50+ expert trainers.",
+    "featured": false,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 1",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 2",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 3",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 4",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 5",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 6",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 7",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Sample Partner 8",
+    "type": "expo",
+    "featured": true,
+    "logo": "",
+    "width": null,
+    "height": null
+  }
+]

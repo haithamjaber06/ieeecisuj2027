@@ -1,0 +1,21 @@
+{
+  "tagline": "All the AI that’s fit to teach",
+  "email": "ieeecis2026@gmail.com",
+  "year": 2026,
+  "social": {
+    "instagram": "",
+    "facebook": "https://www.facebook.com/IEEE.CIS.JU",
+    "linkedin": "",
+    "youtube": ""
+  },
+  "join": {
+    "tracks": [
+      "Machine learning",
+      "Deep learning",
+      "LLMs & NLP",
+      "Computer vision",
+      "Events & media"
+    ],
+    "endpoint": ""
+  }
+}
