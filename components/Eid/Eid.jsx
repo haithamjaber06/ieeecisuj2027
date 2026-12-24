@@ -3,6 +3,10 @@
 import { useEffect, useRef } from "react";
 import styles from "./Eid.module.css";
 
+// Change these to make the robot faster or slower.
+const TOP_SPEED = 1500; // pixels per second
+const CATCH_UP = 14; // higher = follows the cursor more tightly
+
 // EID: a small robot that runs after the cursor. Only for people using a mouse.
 // It moves through a ref, not React state, so React doesn't re-render on every frame.
 export default function Eid() {
@@ -20,16 +24,20 @@ export default function Eid() {
     let y = 0;
     let seen = false;
     let frame = null;
+    let lastTime = 0;
     let idleTimer = null;
 
-    const tick = () => {
+    const tick = (now) => {
+      // Seconds since the last frame, so the speed is the same on every screen.
+      const seconds = Math.min(Math.max(now - lastTime, 0) / 1000, 0.05);
+      lastTime = now;
       const dx = mouseX - (x < mouseX ? 34 : -8) - x;
       const dy = mouseY + 6 - y;
       const distance = Math.hypot(dx, dy);
-      const speed = Math.min(distance * 0.12, 9);
+      const step = Math.min(distance * Math.min(CATCH_UP * seconds, 1), TOP_SPEED * seconds);
       if (distance > 1.5) {
-        x += (dx / distance) * speed;
-        y += (dy / distance) * speed;
+        x += (dx / distance) * step;
+        y += (dy / distance) * step;
       }
       eid.style.transform = `translate(${x}px, ${y}px)`;
 
@@ -58,7 +66,10 @@ export default function Eid() {
       eid.classList.add(styles.show);
       eid.classList.remove(styles.idle);
       clearTimeout(idleTimer);
-      if (!frame) frame = requestAnimationFrame(tick);
+      if (!frame) {
+        lastTime = performance.now();
+        frame = requestAnimationFrame(tick);
+      }
     };
 
     const onLeave = () => eid.classList.remove(styles.show);
