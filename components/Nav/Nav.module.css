@@ -47,6 +47,10 @@
   letter-spacing: 0.08em;
 }
 
+.joinItem {
+  display: none;
+}
+
 .burger {
   display: none;
   position: relative;
@@ -133,6 +137,20 @@
     display: block;
     padding: 18px 0;
     font-size: 14px;
+  }
+
+  .links .joinItem {
+    display: block;
+    margin-top: 28px;
+    border-bottom: 0;
+  }
+
+  .links .joinItem a {
+    display: flex;
+    padding: 14px 20px;
+    color: var(--on-sky);
+    letter-spacing: 0.08em;
+    text-transform: none;
   }
 
   .open .links {
