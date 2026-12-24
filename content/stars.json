@@ -1,0 +1,45 @@
+{
+  "month": "December 2026",
+  "people": [
+    {
+      "name": "Your Full Name",
+      "team": "technical",
+      "reason": "Sample text. Why they were picked goes here, in one or two short lines.",
+      "photo": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "name": "Your Full Name",
+      "team": "research",
+      "reason": "Sample text. Why they were picked goes here, in one or two short lines.",
+      "photo": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "name": "Your Full Name",
+      "team": "event-management",
+      "reason": "Sample text. Why they were picked goes here, in one or two short lines.",
+      "photo": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "name": "Your Full Name",
+      "team": "social-media",
+      "reason": "Sample text. Why they were picked goes here, in one or two short lines.",
+      "photo": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "name": "Your Full Name",
+      "team": "member-development",
+      "reason": "Sample text. Why they were picked goes here, in one or two short lines.",
+      "photo": "",
+      "width": null,
+      "height": null
+    }
+  ]
+}

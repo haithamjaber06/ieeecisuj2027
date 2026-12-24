@@ -1,0 +1,21 @@
+{
+  "intro": "A student-led chapter advancing AI, machine learning and intelligent systems at the University of Jordan since 2017, etched onto one die. Hover a module to send a signal to the core.",
+  "modules": [
+    {
+      "title": "Mission",
+      "text": "To empower students to explore human and artificial intelligence through learning, collaboration and hands-on innovation."
+    },
+    {
+      "title": "Research",
+      "text": "Publishing original work in AI, machine learning and intelligent systems, from peer-reviewed papers to international symposiums."
+    },
+    {
+      "title": "Community",
+      "text": "Hackathons, workshops and peer mentorship that bring together the next generation of AI engineers and researchers."
+    },
+    {
+      "title": "Innovation",
+      "text": "Translating theory into deployable AI: prototypes built by members that go beyond campus and into the real world."
+    }
+  ]
+}

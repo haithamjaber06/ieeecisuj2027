@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Sample workshop 1",
+    "shortTitle": "Sample 1",
+    "date": "Date goes here",
+    "description": "Sample text. Two or three lines about what the workshop covered and who it was for."
+  },
+  {
+    "title": "Sample workshop 2",
+    "shortTitle": "Sample 2",
+    "date": "Date goes here",
+    "description": "Sample text. Two or three lines about what the workshop covered and who it was for."
+  },
+  {
+    "title": "Sample workshop 3",
+    "shortTitle": "Sample 3",
+    "date": "Date goes here",
+    "description": "Sample text. Two or three lines about what the workshop covered and who it was for."
+  },
+  {
+    "title": "Sample workshop 4",
+    "shortTitle": "Sample 4",
+    "date": "Date goes here",
+    "description": "Sample text. Two or three lines about what the workshop covered and who it was for."
+  },
+  {
+    "title": "Sample workshop 5",
+    "shortTitle": "Sample 5",
+    "date": "Date goes here",
+    "description": "Sample text. Two or three lines about what the workshop covered and who it was for."
+  }
+]

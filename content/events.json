@@ -1,0 +1,109 @@
+[
+  {
+    "id": "ai-expo",
+    "name": "AI Expo",
+    "date": "1 & 3 October 2026",
+    "text": "Two days that brought students and partner companies together. Organised and run entirely by IEEE CIS UJ.",
+    "stats": [
+      {
+        "value": "600",
+        "label": "Attendees"
+      },
+      {
+        "value": "35",
+        "label": "Partners"
+      }
+    ],
+    "photos": [
+      {
+        "caption": "Sample photo 1",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 2",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 3",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 4",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 5",
+        "photo": "",
+        "width": null,
+        "height": null
+      }
+    ],
+    "partners": [
+      "Realsoft",
+      "Jiosk",
+      "SmartCell",
+      "Gitrdy"
+    ]
+  },
+  {
+    "id": "ai-week",
+    "name": "AI Week",
+    "date": "14–18 September 2025",
+    "text": "Five days of workshops, expert sessions and panels.",
+    "stats": [
+      {
+        "value": "350",
+        "label": "Attendees"
+      },
+      {
+        "value": "5",
+        "label": "Days"
+      }
+    ],
+    "photos": [
+      {
+        "caption": "Sample photo 1",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 2",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 3",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 4",
+        "photo": "",
+        "width": null,
+        "height": null
+      },
+      {
+        "caption": "Sample photo 5",
+        "photo": "",
+        "width": null,
+        "height": null
+      }
+    ],
+    "programme": [
+      "Workshops",
+      "Expert sessions",
+      "Panels"
+    ]
+  }
+]

@@ -23,6 +23,14 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
+  /* Keeps the footer at the bottom on short pages */
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+main {
+  flex: 1;
 }
 
 a {
@@ -51,6 +59,11 @@ h3 {
   outline-offset: 3px;
 }
 
+/* Only the skip link focuses <main>, so it needs no outline */
+main:focus {
+  outline: none;
+}
+
 /* Centered page column */
 .wrap {
   max-width: 1312px;
@@ -71,6 +84,66 @@ h3 {
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
+}
+
+.hint {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.hint a {
+  color: var(--sky);
+}
+
+/* Buttons: class "btn" plus "btn-sky" (filled) or "btn-ghost" (outline) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-family: var(--body);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: box-shadow 0.25s, transform 0.25s, background 0.25s;
+}
+
+.btn-sky {
+  background: var(--sky);
+  color: var(--on-sky);
+  box-shadow: 0 0 0 1px rgba(79, 195, 247, 0.4), 0 10px 40px -10px rgba(79, 195, 247, 0.6);
+}
+
+.btn-sky:hover {
+  box-shadow: 0 0 0 1px var(--sky), 0 12px 50px -6px rgba(79, 195, 247, 0.85);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  border-color: var(--deep);
+  color: var(--muted);
+}
+
+.btn-ghost:hover {
+  border-color: var(--sky);
+  color: var(--ink);
+}
+
+/* Keyboard users can jump over the menu. Hidden until it gets focus. */
+.skip {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 80;
+  transform: translateY(-200%);
+}
+
+.skip:focus {
+  transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

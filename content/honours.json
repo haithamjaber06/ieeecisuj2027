@@ -1,0 +1,29 @@
+[
+  {
+    "label": "UJ Hackathon · 2024",
+    "big": "3",
+    "small": "RD",
+    "title": "Third place winner",
+    "details": "Generative AI & Game Development tracks at the University of Jordan Hackathon 2024.",
+    "stamp": "",
+    "raised": false
+  },
+  {
+    "label": "Community excellence · 2025",
+    "big": "1",
+    "small": "ST",
+    "title": "Best Student Chapter",
+    "details": "Recognised for outstanding contributions and impactful events that shaped the tech landscape in Jordan.",
+    "stamp": "Winner",
+    "raised": true
+  },
+  {
+    "label": "Event milestone · Sept 2025",
+    "big": "AI",
+    "small": "WEEK",
+    "title": "Biggest AI event in Jordan",
+    "details": "Five days of workshops, expert sessions and panels, 14–18 September 2025.",
+    "stamp": "",
+    "raised": false
+  }
+]

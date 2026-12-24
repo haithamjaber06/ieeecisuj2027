@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is IEEE CIS?",
+    "answer": "The IEEE Computational Intelligence Society (CIS) is a professional society of IEEE focusing on the theory, design, application and development of biologically and linguistically motivated computational paradigms.",
+    "category": "General"
+  },
+  {
+    "question": "What are the benefits of being involved with IEEE CIS?",
+    "answer": "Networking with professionals and researchers, access to cutting-edge research and learning resources, workshops and conferences, and the chance to build leadership and technical skills in computational intelligence.",
+    "category": "General"
+  },
+  {
+    "question": "How can I become a member of IEEE CIS?",
+    "answer": "First join IEEE as a regular or student member, then add the CIS membership. You can register through the IEEE website and select CIS as one of your technical societies.",
+    "category": "Membership"
+  },
+  {
+    "question": "How do I join the IEEE CIS UJ team?",
+    "answer": "Pull the badge on the Team page (or press “Join the chapter”) to open the membership form. No prerequisites, just curiosity.",
+    "category": "Membership"
+  },
+  {
+    "question": "What are the membership fees?",
+    "answer": "Fees depend on your status (student, regular member and so on) and location. Student membership is heavily discounted. Check the IEEE membership portal for the current fees.",
+    "category": "Membership"
+  },
+  {
+    "question": "How can I participate in IEEE CIS events?",
+    "answer": "Most events are open to members and non-members. Upcoming events are announced on our website and social media, with registration links. Members often get discounted or free access.",
+    "category": "Events"
+  },
+  {
+    "question": "Does IEEE CIS offer virtual events?",
+    "answer": "Yes. IEEE CIS regularly hosts virtual workshops, webinars and conferences, announced on our website and social media channels.",
+    "category": "Events"
+  },
+  {
+    "question": "What areas of research does IEEE CIS cover?",
+    "answer": "Neural networks, fuzzy systems, evolutionary computation, deep learning, reinforcement learning, explainable AI and other computational intelligence paradigms.",
+    "category": "Technical"
+  }
+]

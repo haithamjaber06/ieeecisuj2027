@@ -1,0 +1,206 @@
+[
+  {
+    "name": "Your Full Name",
+    "role": "Faculty advisor",
+    "group": "committee",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 1,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Chair",
+    "group": "committee",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 2,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Vice chair",
+    "group": "committee",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 3,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Secretary",
+    "group": "committee",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 4,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Treasurer",
+    "group": "committee",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 5,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Web master",
+    "group": "committee",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 6,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "technical",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 1,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "research",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 2,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "research",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 3,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "event-management",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 4,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "event-management",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 5,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "event-management",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 6,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "social-media",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 7,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "member-development",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 8,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  },
+  {
+    "name": "Your Full Name",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "member-development",
+    "bio": "Sample text. About 25 words go here: what this person studies, what they do in the chapter, and what they care about most in their work.",
+    "order": 9,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": ""
+    }
+  }
+]
