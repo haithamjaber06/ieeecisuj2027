@@ -18,6 +18,8 @@ The website of IEEE CIS UJ, the IEEE Computational Intelligence Society student 
 | `npm run build` | Builds the final site into `out/` |
 | `npm run lighthouse` | Tests speed, accessibility and SEO on `out/` (run the build first; needs Chrome) |
 
+On Windows, a local build of the site shows a few 404 messages for `__PAGE__.txt` files in the browser console. It is a Next.js quirk on Windows only, and the live site is not affected.
+
 ## Folders
 
 | Folder | What's inside |
