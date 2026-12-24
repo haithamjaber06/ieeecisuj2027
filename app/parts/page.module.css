@@ -1,0 +1,11 @@
+.page { display: grid; gap: 28px; padding-top: 48px; padding-bottom: 120px; }
+.numbers { display: flex; flex-wrap: wrap; gap: 24px 40px; }
+.numbers b { display: block; font: 400 72px/0.9 var(--display); color: var(--blue); }
+.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px 22px; }
+.cards > * { flex: 0 1 220px; min-width: 150px; }
+.plain { padding: 28px; border: 1px solid var(--rule); border-radius: 14px; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.photos > div { position: relative; height: 236px; overflow: hidden; border-radius: 10px; }
+.spin { width: 60px; height: 60px; margin: 20px; background: var(--sky); animation: spin 3s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (max-width: 560px) { .cards { gap: 22px 14px; } .cards > * { flex-basis: calc(50% - 7px); min-width: 0; } }

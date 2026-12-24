@@ -1,0 +1,16 @@
+.box {
+  position: relative;
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.holder {
+  visibility: hidden;
+}
+
+.number {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
