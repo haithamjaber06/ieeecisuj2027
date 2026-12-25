@@ -1,0 +1,222 @@
+.stage {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.monitor {
+  padding: 12px 4% 0;
+}
+
+.frame {
+  position: relative;
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--metal-black);
+  box-shadow: 0 34px 70px -28px rgba(0, 0, 0, 0.95), 0 0 90px -30px rgba(79, 195, 247, 0.55);
+}
+
+/* The bars on both sides of the screen */
+.cap {
+  position: absolute;
+  top: -7px;
+  bottom: -7px;
+  width: 16px;
+  border: 1px solid var(--metal-edge);
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--metal-dark), var(--metal-black) 70%);
+}
+
+.capLeft {
+  left: -11px;
+}
+
+.capRight {
+  right: -11px;
+}
+
+.screen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 2px;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+/* Light reflection and thin screen lines, on top of the photos */
+.screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.07), transparent 35%),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px);
+  pointer-events: none;
+}
+
+.shot {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.shot[data-shown] {
+  opacity: 1;
+}
+
+.rec {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 4;
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  text-shadow: 0 0 4px var(--bg); /* readable on bright photos */
+}
+
+.rec::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--live);
+  box-shadow: 0 0 8px var(--live);
+  animation: blink 1.6s steps(2) infinite;
+}
+
+/* ---------- The stand ---------- */
+.stand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.plate {
+  width: 110px;
+  height: 12px;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(var(--metal), var(--metal-dark));
+}
+
+.pole {
+  position: relative;
+  width: 24px;
+  height: 210px;
+  background: linear-gradient(
+    90deg,
+    var(--metal-shade),
+    var(--metal-shine) 38%,
+    var(--metal-light) 62%,
+    var(--metal-shade)
+  );
+}
+
+/* Fades the pole into the page */
+.pole::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 55%, var(--bg));
+}
+
+.collar {
+  position: absolute;
+  top: 14px;
+  left: -5px;
+  width: 34px;
+  height: 22px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--metal-dark), var(--metal) 45%, var(--metal-dark));
+}
+
+.collarLow {
+  top: 132px;
+}
+
+.knob {
+  position: absolute;
+  z-index: 1;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--metal-edge);
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, var(--metal), var(--metal-black) 70%);
+}
+
+.knob::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 9px;
+  width: 10px;
+  height: 38px;
+  border: 1px solid var(--metal-edge);
+  border-radius: 5px;
+  background: var(--metal-dark);
+}
+
+.knobLeft {
+  top: 10px;
+  left: -36px;
+}
+
+.knobRight {
+  top: 128px;
+  right: -36px;
+}
+
+.lever {
+  position: absolute;
+  top: 24px;
+  right: -48px;
+  width: 50px;
+  height: 9px;
+  border: 1px solid var(--metal-edge);
+  border-radius: 5px;
+  background: var(--metal-dark);
+  transform: rotate(28deg);
+  transform-origin: left;
+}
+
+/* ---------- Title and buttons ---------- */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.controls p {
+  color: var(--sky);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 10px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  border-color: var(--sky);
+  color: var(--sky);
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.2;
+  }
+}

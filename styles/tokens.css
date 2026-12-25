@@ -16,6 +16,35 @@
   --blue-dark: #0f4f78; /* dots on blue photo placeholders */
   --photo-bg: #0c1424; /* behind photos and placeholders */
 
+  /* Workshop file box */
+  --box-front: #123c66;
+  --box-front-low: #0b2440;
+  --box-side: #0b2742;
+  --box-back: #0a1f36;
+  --box-bottom: #06121f;
+  --box-edge: #0f3254;
+  --box-hole: #02070d;
+  --box-plate: #e6f6fd;
+  --box-ink: #0a1a26; /* dark text on the plate and the folders */
+
+  /* Workshop folders. Folder 7 has white text, the others have dark text. */
+  --folder-1: #4fc3f7;
+  --folder-2: #b3e5fc;
+  --folder-3: #2cabe2;
+  --folder-4: #7fd3f9;
+  --folder-5: #1a8dc7;
+  --folder-6: #ddf3fc;
+  --folder-7: #156fa3;
+
+  /* Team moments screen and stand */
+  --metal-black: #04060b;
+  --metal-dark: #0d131f;
+  --metal: #2a3448;
+  --metal-edge: #2b3550;
+  --metal-shade: #3e4759;
+  --metal-light: #7d889b;
+  --metal-shine: #d5dde9;
+
   /* Fonts: loaded in app/layout.jsx */
   --display: var(--font-bebas), "Arial Narrow", Impact, sans-serif;
   --body: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
