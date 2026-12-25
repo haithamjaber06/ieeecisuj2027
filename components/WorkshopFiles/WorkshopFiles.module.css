@@ -88,6 +88,19 @@ button.front:hover {
 
 .right {
   transform: rotateY(90deg) translateZ(calc(var(--w) / 2));
+  transform-style: preserve-3d;
+}
+
+/* The chapter's symbol on the side of the box. To resize it, change the scale.
+   It's drawn large and then shrunk, because browsers blur small images on tilted surfaces. */
+.right img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: 40cqw;
+  transform: translate(-50%, -50%) translateZ(0.5px) scale(0.5);
 }
 
 .bottom {

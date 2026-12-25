@@ -51,7 +51,11 @@ export default function WorkshopFiles({ workshops }) {
           <div className={`${styles.face} ${styles.bottom}`} />
           <div className={`${styles.face} ${styles.back}`} />
           <div className={`${styles.face} ${styles.left}`} />
-          <div className={`${styles.face} ${styles.right}`} />
+          <div className={`${styles.face} ${styles.right}`}>
+            {/* Decoration only: the menu already shows the full logo */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logos/ieee-cis-uj-symbol.svg" alt="" width={273} height={320} loading="lazy" />
+          </div>
 
           <div className={styles.folders}>
             {workshops.map((workshop, i) => (

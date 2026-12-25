@@ -39,7 +39,7 @@ export default function Nav() {
     <nav className={`${styles.nav} ${open ? styles.open : ""}`} aria-label="Main">
       <div className={`wrap ${styles.bar}`}>
         <Link className={styles.brand} href="/" aria-label="IEEE CIS UJ, home" onClick={close}>
-          <Image src="/logos/ieee-cis-uj.webp" alt="" width={131} height={48} preload />
+          <Image src="/logos/ieee-cis-uj.svg" alt="" width={131} height={48} preload />
         </Link>
         <button
           ref={burgerRef}
