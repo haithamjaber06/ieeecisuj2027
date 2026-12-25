@@ -45,7 +45,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 | `stars.json` | Stars of the Month. An empty `people` list hides the section |
 | `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |
 | `honours.json` | Award cards. `raised` marks the centre card |
-| `partners.json` | `type` is `main` or `expo`. `featured` shows an Expo partner in the grid |
+| `partners.json` | `type` is `main` or `expo`. `featured` shows a partner in the AI Expo grid (we show 8). A main partner that was also at the Expo can be `featured` too |
 | `workshops.json` | Workshops, oldest first |
 | `moments.json` | Team photos, newest first |
 | `faq.json` | `category` is `General`, `Membership`, `Events` or `Technical` |

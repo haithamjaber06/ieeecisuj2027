@@ -1,5 +1,11 @@
+import BecomePartner from "@/components/BecomePartner/BecomePartner";
+import LogoWall from "@/components/LogoWall/LogoWall";
 import PageHead from "@/components/PageHead/PageHead";
+import PartnerCard from "@/components/PartnerCard/PartnerCard";
+import Section from "@/components/Section/Section";
+import { expoPartners, mainPartners, site } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
+import styles from "./page.module.css";
 
 export const metadata = pageMetadata({
   title: "Partners",
@@ -12,7 +18,28 @@ export default function PartnersPage() {
       <PageHead kicker="Alliance network" title="Our partners.">
         The organisations that back the chapter’s workshops, events and members.
       </PageHead>
-      <p>This page is being built.</p>
+
+      {mainPartners.length > 0 && (
+        <Section aria-labelledby="main-partners">
+          <h2 id="main-partners" className={`mono ${styles.label}`}>
+            Our main partners
+          </h2>
+          <ul className={styles.cards}>
+            {mainPartners.map((partner) => (
+              <PartnerCard key={partner.name} partner={partner} />
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {expoPartners.length > 0 && (
+        <section className={styles.expo} aria-labelledby="expo-partners">
+          <h2 id="expo-partners">AI Expo partners.</h2>
+          <LogoWall partners={expoPartners} />
+        </section>
+      )}
+
+      <BecomePartner email={site.email} />
     </div>
   );
 }

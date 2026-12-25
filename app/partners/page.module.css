@@ -1,0 +1,45 @@
+/* Small label with a line on each side */
+.label {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-top: 12px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.label::before,
+.label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  padding: 44px 0 70px;
+  list-style: none;
+}
+
+.expo {
+  padding: 56px 0 40px;
+  border-top: 1px solid var(--rule);
+}
+
+.expo h2 {
+  margin-bottom: 28px;
+  font-family: var(--display);
+  font-size: clamp(40px, 4.4vw, 64px);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    gap: 28px;
+  }
+}

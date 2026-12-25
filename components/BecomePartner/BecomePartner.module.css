@@ -1,0 +1,41 @@
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px 48px;
+  margin: 32px 0 96px;
+  padding: 40px 36px;
+  border: 1px solid var(--sky);
+  border-radius: 12px;
+}
+
+.panel h2 {
+  font-family: var(--display);
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 400;
+  line-height: 0.92;
+}
+
+.panel p {
+  max-width: 52ch;
+  margin-top: 12px;
+  color: var(--soft);
+}
+
+.contact {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+
+.contact span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 560px) {
+  .panel {
+    padding: 28px 22px;
+  }
+}
