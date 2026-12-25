@@ -1,0 +1,60 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 8px;
+  border-top: 1px solid var(--rule);
+}
+
+.stats div {
+  padding: 22px 0 26px 24px;
+  border-left: 1px solid var(--rule);
+}
+
+.stats dt {
+  color: var(--blue);
+  font-family: var(--display);
+  font-size: clamp(44px, 5vw, 72px);
+  line-height: 0.9;
+}
+
+.stats dd {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* The first number of each row has no line on its left. */
+@media (min-width: 901px) {
+  .stats div:nth-child(5n + 1) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (min-width: 561px) and (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .stats div:nth-child(3n + 1) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stats div {
+    padding-left: 16px;
+  }
+
+  .stats div:nth-child(2n + 1) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}

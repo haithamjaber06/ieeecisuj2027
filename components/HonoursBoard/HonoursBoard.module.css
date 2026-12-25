@@ -1,0 +1,153 @@
+.section {
+  padding: 64px 0 72px;
+  border-top: 1px solid var(--rule);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 24px;
+  align-items: end;
+  margin-top: 36px;
+  list-style: none;
+}
+
+.card {
+  overflow: hidden;
+  padding: 28px 28px 32px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(44, 171, 226, 0.08), rgba(44, 171, 226, 0.02) 60%);
+  transition: border-color 0.35s, box-shadow 0.35s;
+}
+
+/* A band of light that crosses the card when it opens */
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.12) 50%, transparent 65%);
+  transform: translateX(-120%);
+  transition: transform 0.9s ease;
+}
+
+.card[data-open] {
+  border-color: var(--blue);
+  box-shadow: 0 24px 60px -24px rgba(44, 171, 226, 0.6);
+}
+
+.card[data-open]::after {
+  transform: translateX(120%);
+}
+
+.label {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.big {
+  margin: 16px 0 14px;
+  color: var(--blue);
+  font-family: var(--display);
+  font-size: clamp(96px, 11vw, 168px);
+  letter-spacing: -0.01em;
+  line-height: 0.85;
+}
+
+.big sup {
+  position: relative;
+  top: 0.25em;
+  margin-left: 0.06em;
+  font-size: 0.32em;
+  letter-spacing: 0.06em;
+  vertical-align: top;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.details {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.more {
+  position: absolute;
+  bottom: 30px;
+  left: 28px;
+  color: var(--blue);
+}
+
+.more span {
+  font-size: 10px;
+}
+
+.raised {
+  padding: 40px 32px;
+  border-color: var(--sky);
+  background: radial-gradient(
+    120% 80% at 50% 0%,
+    rgba(79, 195, 247, 0.28),
+    rgba(44, 171, 226, 0.06) 60%,
+    rgba(5, 5, 8, 0.4)
+  );
+  box-shadow: 0 0 0 1px rgba(79, 195, 247, 0.35), 0 30px 80px -30px rgba(79, 195, 247, 0.7);
+}
+
+.raised .label {
+  color: var(--sky);
+}
+
+.raised .big {
+  background: linear-gradient(180deg, var(--ink), var(--sky) 55%, var(--folder-5));
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 28px rgba(79, 195, 247, 0.45));
+  font-size: clamp(120px, 14vw, 220px);
+}
+
+.raised h3 {
+  font-size: 26px;
+}
+
+.raised .more {
+  bottom: 40px;
+  left: 32px;
+}
+
+.stamp {
+  position: absolute;
+  top: 22px;
+  right: -6px;
+  padding: 6px 12px;
+  border: 2px solid var(--live);
+  border-radius: 6px;
+  box-shadow: 0 0 18px -4px var(--live);
+  color: var(--live);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  transform: rotate(8deg);
+}
+
+/* Narrow cards: move the stamp down, so it doesn't cover the label */
+@media (max-width: 560px), (min-width: 901px) and (max-width: 1200px) {
+  .stamp {
+    top: 72px;
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .raisedItem {
+    order: -1;
+  }
+}

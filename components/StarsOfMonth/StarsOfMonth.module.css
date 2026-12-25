@@ -1,0 +1,55 @@
+.section {
+  padding: 64px 0 72px;
+  border-top: 1px solid var(--rule);
+}
+
+.hint {
+  margin-top: 10px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px 22px;
+  margin-top: 40px;
+  list-style: none;
+}
+
+.row li {
+  flex: 0 0 200px;
+}
+
+.row li:nth-child(even) {
+  margin-top: 18px;
+}
+
+/* Phones: one row that swipes sideways, from edge to edge of the screen */
+@media (max-width: 640px) {
+  .row {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 16px;
+    margin: 24px calc(var(--gutter) * -1) 0;
+    padding: 18px var(--gutter) 28px;
+    overflow-x: auto;
+    scroll-padding-left: var(--gutter);
+    scroll-snap-type: x mandatory;
+    scrollbar-color: var(--deep) transparent;
+    scrollbar-width: thin;
+  }
+
+  .row li {
+    flex: 0 0 62vw;
+    max-width: 240px;
+    scroll-snap-align: start;
+  }
+
+  .row li:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .row li:only-child {
+    margin: 0 auto;
+  }
+}

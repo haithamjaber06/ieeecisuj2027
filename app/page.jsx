@@ -1,13 +1,19 @@
-import styles from "./page.module.css";
+import EventTeasers from "@/components/EventTeasers/EventTeasers";
+import Hero from "@/components/Hero/Hero";
+import HonoursBoard from "@/components/HonoursBoard/HonoursBoard";
+import StarsOfMonth from "@/components/StarsOfMonth/StarsOfMonth";
+import Stats from "@/components/Stats/Stats";
+import { events, honours, stars, stats } from "@/lib/content";
 
-// Temporary page. The real Home page replaces it.
 export default function HomePage() {
   return (
-    <div className={`wrap ${styles.main}`}>
-      <h1 className={styles.title}>
-        IEEE <span>CIS</span> UJ
-      </h1>
-      <p className="mono">New website coming soon</p>
+    <div className="wrap">
+      <Hero />
+      <Stats stats={stats} />
+      <HonoursBoard honours={honours} />
+      <EventTeasers events={events} />
+      <StarsOfMonth stars={stars} />
+      {/* The chip and the teams go here (step 4f-2) */}
     </div>
   );
 }

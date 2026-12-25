@@ -1,0 +1,79 @@
+/* A thin and a thick line, like the top of a newspaper */
+.top {
+  margin-top: 28px;
+  border-top: 1px solid var(--rule);
+  padding-top: 4px;
+}
+
+.motto {
+  padding-top: 14px;
+  border-top: 4px solid var(--ink);
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-align: center;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
+  gap: 40px;
+  align-items: center;
+  padding: 56px 0 48px;
+}
+
+.headline {
+  font-family: var(--display);
+  font-size: clamp(46px, 7vw, 104px);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  line-height: 0.88;
+}
+
+.line {
+  display: block;
+  white-space: nowrap;
+}
+
+/* "IEEE" and "Intelligence". The hidden text for screen readers is the first child. */
+.line:nth-child(2),
+.line:nth-child(4) {
+  color: var(--blue);
+}
+
+/* "Society": only the outline of the letters */
+.line:nth-child(5) {
+  color: transparent;
+  font-style: italic;
+  transform: skewX(-8deg);
+  transform-origin: left;
+  -webkit-text-stroke: 2px var(--deep);
+}
+
+.symbols {
+  color: var(--sky);
+  opacity: 0.55;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .line:nth-child(5) {
+    -webkit-text-stroke-width: 1.5px;
+  }
+
+  .buttons :global(.btn) {
+    width: 100%;
+  }
+}
