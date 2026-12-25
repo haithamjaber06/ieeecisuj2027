@@ -1,0 +1,27 @@
+/* Links that jump to each event */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 48px;
+}
+
+.jump a {
+  padding: 11px 20px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.jump a:hover {
+  border-color: var(--sky);
+}
+
+.jump span {
+  margin-left: 4px;
+  color: var(--muted);
+  font-weight: 400;
+}
