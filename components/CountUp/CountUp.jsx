@@ -27,6 +27,7 @@ export default function CountUp({ value }) {
     parse(text) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const show = (progress) => {
+    if (!number.current) return; // the visitor just left the page
     const { from, to, suffix } = parse(text);
     const next = Math.round(from + (to - from) * progress) + suffix;
     if (number.current.textContent !== next) number.current.textContent = next;

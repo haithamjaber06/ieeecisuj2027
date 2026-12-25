@@ -1,0 +1,95 @@
+.section {
+  padding: 64px 0 72px;
+  border-top: 1px solid var(--rule);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 36px;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 420px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--photo-bg);
+  overflow: hidden;
+  text-decoration: none;
+  transition: border-color 0.35s;
+}
+
+/* Darkens the photo behind the text */
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 5, 8, 0) 12%, rgba(5, 5, 8, 0.9) 46%, rgba(5, 5, 8, 0.97));
+}
+
+.card:hover,
+.card:focus-visible {
+  border-color: var(--sky);
+}
+
+.text {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  padding: 32px;
+}
+
+.date {
+  color: var(--sky);
+}
+
+.card b {
+  font-family: var(--display);
+  font-size: clamp(72px, 8.4vw, 124px);
+  font-weight: 400;
+  line-height: 0.86;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+  color: var(--soft);
+  font-size: 16px;
+}
+
+.facts strong {
+  color: var(--ink);
+}
+
+.go {
+  margin-top: 10px;
+  color: var(--sky);
+  font-weight: 600;
+}
+
+.card:hover .go {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card {
+    min-height: 340px;
+  }
+
+  .text {
+    padding: 24px;
+  }
+}

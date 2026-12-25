@@ -1,0 +1,54 @@
+.tower {
+  justify-self: end;
+  width: 100%;
+}
+
+.frame {
+  position: relative;
+  width: min(100%, 273px);
+  margin: 0 auto;
+  aspect-ratio: 300 / 660;
+}
+
+/* The picture is bigger than the frame because of the glow around the tower.
+   These numbers put it exactly behind the clocks. */
+.picture {
+  position: absolute;
+  top: -4.545%;
+  left: -13.333%;
+  width: 126.667%;
+  max-width: none;
+  height: 104.545%;
+}
+
+.clocks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.mark {
+  fill: var(--folder-4);
+}
+
+.hand {
+  fill: var(--ink);
+}
+
+.pin {
+  fill: var(--sky);
+}
+
+.tower figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .frame {
+    width: 240px;
+  }
+}
