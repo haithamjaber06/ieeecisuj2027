@@ -41,6 +41,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 |---|---|
 | `site.json` | Email, year, social links, join form settings. An empty link hides its icon |
 | `people.json` | Committee and leaders. `group` is `committee` or `leader`; leaders also need a `team` |
+| `webmaster.json` | "Behind the website" on the Team page. The next web master changes the name, bio, photo and `led` list here |
 | `teams.json` | The seven teams. Other files use a team's `id` |
 | `stars.json` | Stars of the Month. An empty `people` list hides the section |
 | `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |

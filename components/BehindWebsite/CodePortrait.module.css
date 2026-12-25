@@ -1,0 +1,170 @@
+/* --x is where the line is: 0% shows only the portrait, 100% only the code */
+.box {
+  --x: 50%;
+  position: relative;
+  min-height: 460px;
+  cursor: ew-resize;
+  overflow: hidden;
+  touch-action: pan-y; /* up and down still scrolls the page */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.box > img {
+  pointer-events: none;
+}
+
+.code {
+  position: absolute;
+  inset: 0;
+  padding: 28px 0 0 20px;
+  background: var(--bg);
+  color: var(--soft);
+  font-family: var(--code);
+  font-size: 13px;
+  line-height: 1.75;
+  clip-path: inset(0 calc(100% - var(--x)) 0 0);
+  counter-reset: line;
+}
+
+.code > span {
+  display: block;
+  white-space: pre;
+  counter-increment: line;
+}
+
+.code > span::before {
+  content: counter(line);
+  display: inline-block;
+  width: 18px;
+  margin-right: 14px;
+  color: var(--muted);
+  text-align: right;
+  opacity: 0.6;
+}
+
+.code b {
+  color: var(--sky);
+  font-weight: 400;
+}
+
+.code i {
+  color: var(--live);
+  font-style: normal;
+}
+
+/* The line */
+.box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--x);
+  width: 2px;
+  margin-left: -1px;
+  background: var(--sky);
+  box-shadow: 0 0 18px var(--sky);
+  pointer-events: none;
+}
+
+.knob {
+  position: absolute;
+  top: 50%;
+  left: clamp(26px, var(--x), calc(100% - 26px));
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border-radius: 50%;
+  background: var(--sky);
+  box-shadow: 0 0 30px -4px var(--sky);
+  color: var(--on-sky);
+}
+
+.knob:focus-visible {
+  outline-color: var(--ink);
+}
+
+.knob svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ---------- The character ---------- */
+.puller {
+  position: absolute;
+  bottom: 6px;
+  left: clamp(0px, var(--x), calc(100% - 42px));
+  z-index: 2;
+  width: 42px;
+  height: 53px;
+  pointer-events: none;
+}
+
+.puller[data-left] {
+  left: clamp(42px, var(--x), 100%);
+  transform: translateX(-100%) scaleX(-1);
+}
+
+.puller svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 0 5px rgba(79, 195, 247, 0.6));
+}
+
+.lean {
+  transform-origin: 22px 48px;
+  transition: transform 0.2s;
+}
+
+.puller[data-pull] .lean {
+  transform: rotate(9deg);
+}
+
+.legLeft,
+.legRight {
+  transform-box: fill-box;
+  transform-origin: 50% 10%;
+}
+
+.puller[data-pull] .legLeft {
+  animation: stride 0.3s ease-in-out infinite alternate;
+}
+
+.puller[data-pull] .legRight {
+  animation: stride 0.3s ease-in-out infinite alternate-reverse;
+}
+
+.puller[data-pull] .top {
+  animation: bob 0.15s ease-in-out infinite alternate;
+}
+
+@keyframes stride {
+  from {
+    transform: rotate(32deg);
+  }
+
+  to {
+    transform: rotate(-32deg);
+  }
+}
+
+@keyframes bob {
+  to {
+    transform: translateY(-1.6px);
+  }
+}
+
+@media (max-width: 700px) {
+  .box {
+    min-height: 400px;
+  }
+
+  .code {
+    padding-left: 8px;
+    font-size: 12px;
+  }
+}

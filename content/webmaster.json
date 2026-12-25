@@ -1,0 +1,13 @@
+{
+  "name": "Haitham Jaber",
+  "role": "Web master",
+  "bio": "Led the design and development of the IEEE CIS UJ website, from architecture to performance.",
+  "led": ["Design", "Development", "Architecture", "Performance"],
+  "photo": "haitham-jaber-web.webp",
+  "width": 1280,
+  "height": 1181,
+  "focus": "50% 20%",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/haitham-jaber-6a06a832b/"
+  }
+}

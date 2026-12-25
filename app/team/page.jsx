@@ -1,4 +1,8 @@
-import PageHead from "@/components/PageHead/PageHead";
+import BehindWebsite from "@/components/BehindWebsite/BehindWebsite";
+import CommitteeSlides from "@/components/CommitteeSlides/CommitteeSlides";
+import JoinSteps from "@/components/JoinSteps/JoinSteps";
+import LeaderCards from "@/components/LeaderCards/LeaderCards";
+import { committee, leaders, webmaster } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
@@ -9,8 +13,11 @@ export const metadata = pageMetadata({
 export default function TeamPage() {
   return (
     <div className="wrap">
-      <PageHead kicker="The committee" title="The committee." />
-      <p>This page is being built.</p>
+      <CommitteeSlides people={committee} />
+      {leaders.length > 0 && <LeaderCards leaders={leaders} />}
+      <JoinSteps />
+      {/* The "Wanted: you." badge panel goes here (Join step) */}
+      <BehindWebsite webmaster={webmaster} />
     </div>
   );
 }
