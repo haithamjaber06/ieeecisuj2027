@@ -48,6 +48,8 @@
   /* Fonts: loaded in app/layout.jsx */
   --display: var(--font-bebas), "Arial Narrow", Impact, sans-serif;
   --body: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Only for the code drawing on the Team page. It uses fonts the device already has. */
+  --code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* Space at the left and right of the page */
   --gutter: clamp(16px, 4vw, 64px);
