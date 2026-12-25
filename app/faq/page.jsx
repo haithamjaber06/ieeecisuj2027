@@ -1,4 +1,6 @@
+import FaqList from "@/components/FaqList/FaqList";
 import PageHead from "@/components/PageHead/PageHead";
+import { faq, site } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
@@ -9,8 +11,11 @@ export const metadata = pageMetadata({
 export default function FaqPage() {
   return (
     <div className="wrap">
-      <PageHead kicker="Support channel" title="Got questions?" />
-      <p>This page is being built.</p>
+      <PageHead kicker="Support channel" title="Got questions?">
+        The things students ask us most. Can’t find yours? Email{" "}
+        <a href={`mailto:${site.email}`}>{site.email}</a>.
+      </PageHead>
+      <FaqList items={faq} />
     </div>
   );
 }
