@@ -5,6 +5,7 @@
   --bg: #050508; /* page background */
   --panel: #0c0c14; /* raised panels */
   --ink: #ffffff; /* main text */
+  --soft: #c3cfdd; /* text between the main and secondary colors */
   --muted: #a0a8b8; /* secondary text */
   --blue: #2cabe2; /* primary blue */
   --sky: #4fc3f7; /* light blue: buttons, hover, focus */

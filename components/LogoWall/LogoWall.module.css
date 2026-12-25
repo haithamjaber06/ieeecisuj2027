@@ -1,0 +1,61 @@
+.wall {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+  list-style: none;
+}
+
+.wall li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 148px;
+  padding: 20px;
+  /* The lines between the cells */
+  box-shadow: 0 0 0 1px var(--rule);
+  color: var(--soft);
+  transition: color 0.25s, background 0.25s;
+}
+
+.wall li:hover {
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.logo {
+  width: auto;
+  max-width: 100%;
+  height: 56px;
+  object-fit: contain;
+}
+
+.name {
+  max-width: 100%;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  .wall {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wall li {
+    height: 120px;
+    padding: 12px;
+  }
+
+  .logo {
+    height: 44px;
+  }
+
+  .name {
+    font-size: 15px;
+  }
+}
