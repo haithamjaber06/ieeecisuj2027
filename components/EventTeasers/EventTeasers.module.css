@@ -20,8 +20,6 @@
   border-radius: 14px;
   background: var(--photo-bg);
   overflow: hidden;
-  text-decoration: none;
-  transition: border-color 0.35s;
 }
 
 /* Darkens the photo behind the text */
@@ -30,11 +28,6 @@
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, rgba(5, 5, 8, 0) 12%, rgba(5, 5, 8, 0.9) 46%, rgba(5, 5, 8, 0.97));
-}
-
-.card:hover,
-.card:focus-visible {
-  border-color: var(--sky);
 }
 
 .text {
@@ -50,7 +43,7 @@
   color: var(--sky);
 }
 
-.card b {
+.card h3 {
   font-family: var(--display);
   font-size: clamp(72px, 8.4vw, 124px);
   font-weight: 400;
@@ -69,13 +62,16 @@
   color: var(--ink);
 }
 
+/* The padding makes the link easier to tap */
 .go {
-  margin-top: 10px;
+  justify-self: start;
+  padding: 10px 0;
   color: var(--sky);
   font-weight: 600;
+  text-decoration: none;
 }
 
-.card:hover .go {
+.go:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
 }

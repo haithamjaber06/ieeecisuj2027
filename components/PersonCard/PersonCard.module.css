@@ -15,34 +15,22 @@
   transform: scale(1.04);
 }
 
-.number,
-.star {
-  position: absolute;
-  z-index: 2;
-  color: var(--sky);
-}
-
 .number {
+  position: absolute;
   top: 10px;
   left: 12px;
+  z-index: 2;
+  color: var(--sky);
   font-family: var(--display);
   font-size: 40px;
   line-height: 1;
-}
-
-.star {
-  top: 12px;
-  left: 12px;
-  width: 30px;
-  height: 30px;
 }
 
 .filled {
   background: var(--blue);
 }
 
-.filled .number,
-.filled .star {
+.filled .number {
   color: var(--on-sky);
 }
 
