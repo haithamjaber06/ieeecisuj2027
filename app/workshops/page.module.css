@@ -1,0 +1,40 @@
+.files {
+  padding-bottom: 96px;
+}
+
+.moments {
+  padding: 24px 0 96px;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 56px;
+  padding-top: 18px;
+  border-top: 4px solid var(--ink);
+}
+
+.head h2 {
+  font-family: var(--display);
+  font-size: clamp(56px, 7vw, 104px);
+  font-weight: 400;
+  line-height: 0.9;
+}
+
+.head h2 em {
+  color: var(--blue);
+  font-style: normal;
+}
+
+.head > p {
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .head {
+    grid-template-columns: 1fr;
+  }
+}
