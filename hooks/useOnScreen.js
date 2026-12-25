@@ -9,8 +9,11 @@ export function useOnScreen(ref, onChange, { threshold = 0, rootMargin = "0px" }
 
   useEffect(() => {
     const observer = new IntersectionObserver(
-      // If several changes arrive together, only the last one matters.
-      (entries) => report(entries[entries.length - 1]),
+      (entries) => {
+        if (!ref.current) return; // the visitor just left the page
+        // If several changes arrive together, only the last one matters.
+        report(entries[entries.length - 1]);
+      },
       { threshold: threshold > 0 ? [0, threshold] : 0, rootMargin },
     );
     observer.observe(ref.current);

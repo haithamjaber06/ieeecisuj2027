@@ -57,6 +57,7 @@ function group(seed) {
 }
 
 export function drawPlaceholder(canvas, { kind, seed, filled }) {
+  if (!canvas) return; // the visitor just left the page
   const width = canvas.clientWidth;
   const height = canvas.clientHeight;
   const ratio = Math.min(window.devicePixelRatio || 1, 2);

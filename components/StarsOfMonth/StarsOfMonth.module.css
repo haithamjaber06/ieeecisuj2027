@@ -7,49 +7,238 @@
   margin-top: 10px;
 }
 
-.row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 28px 22px;
-  margin-top: 40px;
+/* ---------- The fan ----------
+   --card: a card's width
+   --slide and --turn: how far the last card is from the front one. The others are spread evenly between. */
+.deck {
+  --card: 256px;
+  --slide: 22px;
+  --turn: 5deg;
+  --room: 60px; /* space on the right for the turned cards */
+
+  position: relative;
+  width: calc(var(--card) + var(--room));
+  height: calc(var(--card) * 1.46);
+  margin: 36px auto 0;
   list-style: none;
 }
 
-.row li {
-  flex: 0 0 200px;
+.deck[data-single] {
+  width: var(--card);
 }
 
-.row li:nth-child(even) {
-  margin-top: 18px;
+.card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--card);
+  height: 100%;
+  transform: translateX(calc(var(--slide) * var(--depth) / var(--behind)))
+    rotate(calc(var(--turn) * var(--depth) / var(--behind)));
+  transform-origin: 50% 120%;
+  transition: transform 0.5s cubic-bezier(0.3, 1.2, 0.5, 1);
 }
 
-/* Phones: one row that swipes sideways, from edge to edge of the screen */
-@media (max-width: 640px) {
-  .row {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    gap: 16px;
-    margin: 24px calc(var(--gutter) * -1) 0;
-    padding: 18px var(--gutter) 28px;
-    overflow-x: auto;
-    scroll-padding-left: var(--gutter);
-    scroll-snap-type: x mandatory;
-    scrollbar-color: var(--deep) transparent;
-    scrollbar-width: thin;
+.face {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 14px 34px 16px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, var(--ink), var(--box-plate) 60%);
+  box-shadow: 0 0 0 1px var(--box-edge), 0 14px 34px -8px rgba(0, 0, 0, 0.7);
+  color: var(--box-ink);
+  overflow: hidden;
+  transition: transform 0.25s;
+}
+
+/* The cards behind the front one have a blue shade over them */
+.face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--folder-7);
+  opacity: 0.62;
+  transition: opacity 0.4s;
+}
+
+.card[data-front] .face::after {
+  opacity: 0;
+}
+
+.corner {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  width: 34px;
+  color: var(--folder-7);
+  font-family: var(--display);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.corner svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* The second corner is upside down, like on a real card */
+.corner:last-child {
+  top: auto;
+  right: 0;
+  bottom: 12px;
+  left: auto;
+  transform: rotate(180deg);
+}
+
+/* The photo takes the space the text leaves, so long texts always fit */
+.photo {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  border: 2px solid var(--folder-7);
+  border-radius: 8px;
+  background: var(--photo-bg);
+  overflow: hidden;
+}
+
+.text {
+  padding-top: 10px;
+}
+
+.text h3 {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+
+.team {
+  margin-top: 3px;
+  color: var(--blue-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.reason {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 16px;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* With a mouse, a card behind the front one lifts a little. The clickable area stays still. */
+@media (hover: hover) {
+  .card:not([data-front]):hover .face {
+    transform: translateY(-16px);
   }
 
-  .row li {
-    flex: 0 0 62vw;
-    max-width: 240px;
-    scroll-snap-align: start;
+  .card:not([data-front]):hover .face::after {
+    opacity: 0.3;
+  }
+}
+
+/* ---------- Buttons ---------- */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls button {
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  border-color: var(--sky);
+  color: var(--sky);
+}
+
+@media (min-width: 701px) {
+  .deck {
+    --card: 370px;
+    --slide: 90px;
+    --turn: 14deg;
+    --room: 250px;
   }
 
-  .row li:nth-child(even) {
-    margin-top: 0;
+  .face {
+    padding: 18px 48px 22px;
+    border-radius: 20px;
   }
 
-  .row li:only-child {
-    margin: 0 auto;
+  .cover {
+    border-radius: 20px;
+  }
+
+  .corner {
+    top: 16px;
+    width: 48px;
+    font-size: 38px;
+  }
+
+  .corner:last-child {
+    bottom: 16px;
+  }
+
+  .corner svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .text h3 {
+    font-size: 40px;
+  }
+
+  .team {
+    font-size: 14px;
+  }
+
+  .reason {
+    font-size: 15px;
+  }
+
+  .controls {
+    margin-top: 72px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .deck {
+    --slide: 300px;
+    --turn: 18deg;
+    --room: 480px;
   }
 }
