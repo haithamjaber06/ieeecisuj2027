@@ -82,7 +82,7 @@
   color: var(--sky);
 }
 
-/* ---------- The chip: a tilted plane with seven layers floating above it ----------
+/* ---------- The chip: a tilted plane with eight layers floating above it ----------
    --size: a layer's width */
 .scene {
   position: relative;
@@ -147,7 +147,71 @@
   border-radius: inherit;
 }
 
-/* 01 Socket: rows of contacts and a metal lever */
+/* 01 Motherboard: wires, memory slots, a row of ports and two mounting holes */
+.motherboard {
+  --size: 88%;
+
+  border: 1px solid var(--chip-edge);
+  border-radius: 2%;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 3%, rgba(79, 195, 247, 0.22) 3% 3.4%) center / 100% 84% no-repeat,
+    linear-gradient(135deg, var(--chip-board-light), var(--chip-board));
+}
+
+.motherboard i {
+  position: absolute;
+  border-radius: 2px;
+}
+
+/* Memory slots, on the right */
+.motherboard i:nth-child(-n + 2) {
+  top: 14%;
+  right: 5%;
+  width: 1.8%;
+  height: 72%;
+  background: var(--chip-metal);
+}
+
+.motherboard i:nth-child(2) {
+  right: 1.8%;
+}
+
+/* Ports, on the left */
+.motherboard i:nth-child(n + 3) {
+  top: 16%;
+  left: 1.5%;
+  width: 5%;
+  height: 18%;
+  background: linear-gradient(90deg, var(--metal-shine), var(--chip-metal-dark));
+}
+
+.motherboard i:nth-child(4) {
+  top: 41%;
+}
+
+.motherboard i:nth-child(5) {
+  top: 66%;
+}
+
+/* Mounting holes, in two corners */
+.motherboard i:nth-child(n + 6) {
+  top: 2.5%;
+  left: 2.5%;
+  width: 4%;
+  height: 4%;
+  border: 2px solid var(--chip-copper);
+  border-radius: 50%;
+  background: var(--box-hole);
+}
+
+.motherboard i:nth-child(7) {
+  top: auto;
+  right: 2.5%;
+  bottom: 2.5%;
+  left: auto;
+}
+
+/* 02 Socket: rows of contacts and a metal lever */
 .socket {
   --size: 68%;
 
@@ -180,7 +244,7 @@
   background: var(--chip-metal-light);
 }
 
-/* 02 Substrate: solder balls */
+/* 03 Substrate: solder balls */
 .substrate {
   --size: 62%;
 
@@ -197,7 +261,7 @@
     linear-gradient(135deg, var(--chip-board-light), var(--chip-board));
 }
 
-/* 03 Power: fine wires, with small parts around the edge */
+/* 04 Power: fine wires, with small parts around the edge */
 .power {
   --size: 56%;
 
@@ -224,7 +288,7 @@
   );
 }
 
-/* 04 Interposer: a grid of contacts */
+/* 05 Interposer: a grid of contacts */
 .interposer {
   --size: 50%;
 
@@ -234,7 +298,7 @@
     linear-gradient(135deg, var(--chip-silicon), var(--chip-silicon-dark));
 }
 
-/* 05 Memory: two stacks on each side of a processor */
+/* 06 Memory: two stacks on each side of a processor */
 .memory {
   --size: 46%;
 }
@@ -262,7 +326,7 @@
   background: linear-gradient(135deg, var(--chip-die), var(--chip-die-violet) 45%, var(--chip-die-blue));
 }
 
-/* 06 Compute die: 16 cores */
+/* 07 Compute die: 16 cores */
 .compute {
   --size: 34%;
 
@@ -294,7 +358,7 @@
   box-shadow: 0 0 10px var(--sky);
 }
 
-/* 07 Lid: brushed metal with the chapter's name and a corner mark */
+/* 08 Lid: brushed metal with the chapter's name and a corner mark */
 .lid {
   --size: 52%;
 

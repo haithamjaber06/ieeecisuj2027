@@ -9,7 +9,7 @@ const CAPACITORS = [
   [2, 30], [2, 62], [91, 28], [91, 64],
 ];
 
-// The seven layers of the chip, from top to bottom. The first one belongs to the first team, and so on.
+// The eight layers of the chip, from top to bottom. The first one belongs to the first team, and so on.
 export const LAYERS = [
   { name: "Integrated heat spreader", look: styles.lid },
   { name: "Compute die", look: styles.compute, inside: cells(16) },
@@ -34,6 +34,7 @@ export const LAYERS = [
   },
   { name: "Package substrate & solder balls", look: styles.substrate },
   { name: "Socket & backplate", look: styles.socket, inside: <i /> },
+  { name: "Motherboard", look: styles.motherboard, inside: cells(7) },
 ];
 
 // How high a layer floats, in pixels. The active layer lifts a little, and the ones above it move out of the way.
@@ -46,7 +47,7 @@ function heightOf(level, activeLevel) {
 
 // The chip drawing, made only with CSS 3D. "active" is the layer to show, from 0 at the top.
 export default function ChipLayers({ active, year }) {
-  const levels = LAYERS.length - 1; // the socket is level 0, the lid is level 6
+  const levels = LAYERS.length - 1; // the motherboard is level 0, the lid is level 7
 
   return (
     <div className={styles.scene} aria-hidden="true">

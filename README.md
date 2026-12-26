@@ -42,7 +42,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 | `site.json` | Email, year, social links, join form settings. An empty link hides its icon |
 | `people.json` | Committee and leaders. `group` is `committee` or `leader`; leaders also need a `team` |
 | `webmaster.json` | "Behind the website" on the Team page. The next web master changes the name, bio, photo and `led` list here |
-| `teams.json` | The seven teams, one per layer of the chip on Home, so there must be exactly seven. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` and `webmaster.json` |
+| `teams.json` | The eight teams, one per layer of the chip on Home, so there must be exactly eight. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` |
 | `stars.json` | Stars of the Month. An empty `people` list hides the section |
 | `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
