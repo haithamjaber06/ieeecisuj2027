@@ -42,7 +42,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 | `site.json` | Email, year, social links, join form settings. An empty link hides its icon |
 | `people.json` | Committee and leaders. `group` is `committee` or `leader`; leaders also need a `team` |
 | `webmaster.json` | "Behind the website" on the Team page. The next web master changes the name, bio, photo and `led` list here |
-| `teams.json` | The seven teams. Other files use a team's `id` |
+| `teams.json` | The seven teams, one per layer of the chip on Home, so there must be exactly seven. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` and `webmaster.json` |
 | `stars.json` | Stars of the Month. An empty `people` list hides the section |
 | `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
@@ -51,7 +51,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 | `moments.json` | Team photos, newest first |
 | `faq.json` | `category` is `General`, `Membership`, `Events` or `Technical` |
 | `stats.json` | The numbers on Home |
-| `chip.json` | The chip section on Home |
+| `chip.json` | The chip section on Home. It needs exactly four modules |
 
 - `photo` and `logo` are file names. Leave them as `""` to show a placeholder. If a file is missing, the build prints a warning and the site shows the placeholder.
 - `width` and `height` are the image's size in pixels.

@@ -1,16 +1,34 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import styles from "./RevealCard.module.css";
 
 // A card that shows its details on mouse hover, tap, or keyboard focus.
 // - label: what screen readers call the card, for example the person's name
 // - action: an optional link shown in the corner while the card is open
+// - closeOnOutsideTap: closes the card when something else is tapped, so only one stays open
 // Inside the card, wrap text in <Details> (shown when open) or <Summary> (hidden when open).
 // In another component's CSS, use .yourClass[data-open] to style the open card.
-export default function RevealCard({ label, action, className = "", style, children }) {
+export default function RevealCard({
+  label,
+  action,
+  closeOnOutsideTap = false,
+  className = "",
+  style,
+  children,
+}) {
+  const card = useRef(null);
   const [open, setOpen] = useState(false);
   const openedByKeyboard = useRef(false);
+
+  useEffect(() => {
+    if (!open || !closeOnOutsideTap) return;
+    const onClick = (event) => {
+      if (!card.current?.contains(event.target)) setOpen(false);
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, [open, closeOnOutsideTap]);
 
   const onFocus = (event) => {
     // :focus-visible is true for keyboard focus, not for a mouse click or a tap.
@@ -28,6 +46,7 @@ export default function RevealCard({ label, action, className = "", style, child
 
   return (
     <article
+      ref={card}
       className={`${styles.card} ${className}`}
       style={style}
       data-open={open || undefined}

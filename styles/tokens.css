@@ -45,6 +45,25 @@
   --metal-light: #7d889b;
   --metal-shine: #d5dde9;
 
+  /* The chip that comes apart on Home */
+  --chip-board: #0b1f35;
+  --chip-board-light: #0e2a44;
+  --chip-edge: #2a4a6a;
+  --chip-power: #0f3b55;
+  --chip-copper: #8a6a3a;
+  --chip-silicon: #3a5068;
+  --chip-silicon-dark: #24384e;
+  --chip-silicon-edge: #6e8aa6;
+  --chip-memory: #4b6c93;
+  --chip-die: #1a2748;
+  --chip-die-violet: #322b6d;
+  --chip-die-blue: #185c8e;
+  --chip-metal: #8e9aa8;
+  --chip-metal-light: #c0ccd9;
+  --chip-metal-dark: #5c6878;
+  --chip-lid: #e6ecf2;
+  --chip-lid-shade: #a9b5c2;
+
   /* Fonts: loaded in app/layout.jsx */
   --display: var(--font-bebas), "Arial Narrow", Impact, sans-serif;
   --body: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;

@@ -1,0 +1,275 @@
+.section {
+  position: relative;
+  padding: 80px 0 72px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: linear-gradient(180deg, rgba(6, 9, 18, 0.9), rgba(8, 12, 24, 0.95));
+  overflow: hidden;
+}
+
+.head {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.head h2 {
+  font-family: var(--display);
+  font-size: clamp(56px, 7vw, 104px);
+  font-weight: 400;
+  line-height: 0.9;
+}
+
+.head h2 em {
+  color: var(--blue);
+  font-style: normal;
+}
+
+.head > p {
+  color: var(--muted);
+  font-size: 16px;
+  font-style: italic;
+}
+
+/* Two modules on each side of the chip */
+.board {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 340px) 1fr;
+  gap: 56px 72px;
+  align-items: center;
+}
+
+.module {
+  min-width: 0;
+}
+
+.module[data-module="0"],
+.module[data-module="2"] {
+  grid-column: 1;
+}
+
+.module[data-module="1"],
+.module[data-module="3"] {
+  grid-column: 3;
+}
+
+.module[data-module="0"],
+.module[data-module="1"] {
+  grid-row: 1;
+}
+
+.module[data-module="2"],
+.module[data-module="3"] {
+  grid-row: 2;
+}
+
+.card {
+  padding: 24px 24px 26px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: rgba(5, 5, 8, 0.9);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.card[data-open] {
+  border-color: var(--sky);
+  box-shadow: 0 0 0 1px rgba(79, 195, 247, 0.35), 0 0 50px -8px rgba(79, 195, 247, 0.55);
+  transform: translateY(-2px);
+}
+
+.card :global(.kicker) {
+  color: var(--sky);
+}
+
+.card h3 {
+  margin: 8px 0 10px;
+  font-family: var(--display);
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.text {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.more {
+  position: absolute;
+  bottom: 26px;
+  left: 24px;
+  color: var(--blue);
+}
+
+.more span {
+  font-size: 10px;
+}
+
+/* ---------- The chip ---------- */
+.die {
+  --pin: rgba(234, 241, 250, 0.6);
+
+  position: relative;
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  aspect-ratio: 1;
+  border: 2px solid rgba(234, 241, 250, 0.7);
+  border-radius: 8px;
+  background: var(--photo-bg);
+  box-shadow: 0 0 90px -10px rgba(44, 171, 226, 0.55), inset 0 0 40px rgba(44, 171, 226, 0.08);
+}
+
+/* The pins: top and bottom, then left and right */
+.die::before,
+.die::after {
+  content: "";
+  position: absolute;
+}
+
+.die::before {
+  inset: -16px 18px;
+  background:
+    repeating-linear-gradient(90deg, var(--pin) 0 5px, transparent 5px 22px) top / 100% 12px no-repeat,
+    repeating-linear-gradient(90deg, var(--pin) 0 5px, transparent 5px 22px) bottom / 100% 12px no-repeat;
+}
+
+.die::after {
+  inset: 18px -16px;
+  background:
+    repeating-linear-gradient(180deg, var(--pin) 0 5px, transparent 5px 22px) left / 12px 100% no-repeat,
+    repeating-linear-gradient(180deg, var(--pin) 0 5px, transparent 5px 22px) right / 12px 100% no-repeat;
+}
+
+.core {
+  position: absolute;
+  inset: 9%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4%;
+  padding: 4%;
+  border: 1px solid rgba(44, 171, 226, 0.6);
+}
+
+.core i {
+  border-radius: 2px;
+  background: rgba(234, 241, 250, 0.05);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+
+.label b {
+  font-family: var(--display);
+  font-size: clamp(48px, 5vw, 68px);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.label span {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+/* ---------- The lines ---------- */
+.traces {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.traces path {
+  fill: none;
+  stroke: rgba(147, 163, 184, 0.28);
+  stroke-width: 1.5;
+  transition: stroke 0.3s;
+}
+
+.traces circle {
+  fill: var(--bg);
+  stroke: rgba(147, 163, 184, 0.5);
+  stroke-width: 1.5;
+}
+
+/* ---------- An open module lights up its cells and its line ---------- */
+.section:has([data-module="0"] [data-open]) .core [data-part="0"],
+.section:has([data-module="1"] [data-open]) .core [data-part="1"],
+.section:has([data-module="2"] [data-open]) .core [data-part="2"],
+.section:has([data-module="3"] [data-open]) .core [data-part="3"] {
+  background: var(--blue);
+  box-shadow: 0 0 18px var(--blue);
+}
+
+.section:has([data-module="0"] [data-open]) .traces [data-part="0"],
+.section:has([data-module="1"] [data-open]) .traces [data-part="1"],
+.section:has([data-module="2"] [data-open]) .traces [data-part="2"],
+.section:has([data-module="3"] [data-open]) .traces [data-part="3"] {
+  stroke: var(--sky);
+  stroke-dasharray: 6 10;
+  filter: drop-shadow(0 0 6px var(--sky));
+  animation: flow 1s linear infinite;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -32;
+  }
+}
+
+/* ---------- Narrower screens: the chip sits between the modules ---------- */
+@media (max-width: 1100px) {
+  .board {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .module[data-module],
+  .die {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .die {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 300px;
+    margin: 24px auto 40px;
+  }
+
+  .traces {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Leaves room for the pins */
+  .die {
+    max-width: 260px;
+  }
+}
