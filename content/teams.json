@@ -36,9 +36,15 @@
     "order": 6
   },
   {
-    "id": "website",
-    "name": "Website team",
-    "description": "Building the chapter’s home online. The socket everything plugs into: the website that brings our teams, events and members together, and opens the door for new ones.",
+    "id": "marketing",
+    "name": "Marketing team",
+    "description": "Getting the word out. The socket that locks everything in place and brings the power in: campaigns and promotion that fill every event and workshop.",
     "order": 7
+  },
+  {
+    "id": "public-relations",
+    "name": "Public relations team",
+    "description": "Building lasting connections. The motherboard that links the chip to the world around it, the way this team links the chapter to partners, sponsors and guests.",
+    "order": 8
   }
 ]

@@ -19,7 +19,7 @@ export default function TeamStack({ teams, year }) {
     );
   }
 
-  const layerNumber = (i) => twoDigits(LAYERS.length - i); // the top layer is 07
+  const layerNumber = (i) => twoDigits(LAYERS.length - i); // the top layer is 08
 
   return (
     <section className={`wrap ${styles.section}`} aria-labelledby="teams">
