@@ -1,36 +1,81 @@
-import RevealCard, { Details, Summary } from "@/components/RevealCard/RevealCard";
+"use client";
+
+import { useRef, useState } from "react";
+import Section from "@/components/Section/Section";
 import SectionHead from "@/components/SectionHead/SectionHead";
+import { useScatter } from "@/hooks/useScatter";
+import Seal from "./Seal";
 import styles from "./HonoursBoard.module.css";
 
-// The chapter's awards. The layout is made for three cards, with the raised one in the middle.
+const ARROWS = { ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 };
+
+// The chapter's awards. The floating icons on the right choose which award the page on the left shows.
+// The icons land in new random spots on every visit. The "raised" award is the largest and shows first.
 export default function HonoursBoard({ honours }) {
+  const field = useRef(null);
+  const [selected, setSelected] = useState(Math.max(0, honours.findIndex((h) => h.raised)));
+  useScatter(field);
+
+  const onKeyDown = (event) => {
+    const by = ARROWS[event.key];
+    if (!by) return;
+    event.preventDefault();
+    const next = (selected + by + honours.length) % honours.length;
+    setSelected(next);
+    field.current.children[next].focus();
+  };
+
   return (
-    <section className={styles.section} aria-labelledby="honours">
+    <Section className={styles.section} aria-labelledby="honours">
       <SectionHead id="honours" kicker="Recognition & impact" title="The honours board." />
-      <ul className={styles.grid}>
-        {honours.map((honour) => (
-          <li key={honour.title} className={honour.raised ? styles.raisedItem : undefined}>
-            <RevealCard
-              label={honour.title}
-              className={`${styles.card} ${honour.raised ? styles.raised : ""}`}
+      <p className={`hint ${styles.hint}`}>Pick an icon to read about the award.</p>
+
+      <div className={styles.board}>
+        <div ref={field} className={styles.field} role="tablist" aria-labelledby="honours" onKeyDown={onKeyDown}>
+          {honours.map((honour, i) => (
+            <button
+              key={honour.title}
+              type="button"
+              role="tab"
+              id={`award-tab-${i}`}
+              aria-controls={`award-${i}`}
+              aria-selected={i === selected}
+              tabIndex={i === selected ? 0 : -1}
+              className={`${styles.pick} ${honour.raised ? styles.large : ""}`}
+              onClick={() => setSelected(i)}
+              onPointerEnter={(event) => event.pointerType === "mouse" && setSelected(i)}
             >
-              {honour.stamp && <span className={styles.stamp}>{honour.stamp}</span>}
-              <p className={`mono ${styles.label}`}>{honour.label}</p>
-              <p className={styles.big}>
-                {honour.big}
-                <sup>{honour.small}</sup>
-              </p>
-              <h3>{honour.title}</h3>
-              <Details className={styles.details}>{honour.details}</Details>
-              <Summary className={styles.more}>
-                <span className="mono" aria-hidden="true">
-                  + Details
+              <span className={styles.float}>
+                <Seal icon={honour.icon} />
+                <span className={styles.name}>{honour.shortTitle}</span>
+              </span>
+            </button>
+          ))}
+        </div>
+
+        {/* All the awards share one spot, so the page keeps its size when the award changes */}
+        <div className={styles.page}>
+          {honours.map((honour, i) => (
+            <div
+              key={honour.title}
+              role="tabpanel"
+              id={`award-${i}`}
+              aria-labelledby={`award-tab-${i}`}
+              data-shown={i === selected || undefined}
+            >
+              <Seal icon={honour.icon}>
+                <span className={`${styles.big} ${honour.big.length > 1 ? styles.wide : ""}`}>
+                  {honour.big}
+                  <sup>{honour.small}</sup>
                 </span>
-              </Summary>
-            </RevealCard>
-          </li>
-        ))}
-      </ul>
-    </section>
+              </Seal>
+              <h3>{honour.title}</h3>
+              <p className="kicker">{honour.label}</p>
+              <p className={styles.details}>{honour.details}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Section>
   );
 }

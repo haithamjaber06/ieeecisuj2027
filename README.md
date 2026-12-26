@@ -45,7 +45,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 | `teams.json` | The seven teams. Other files use a team's `id` |
 | `stars.json` | Stars of the Month. An empty `people` list hides the section |
 | `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |
-| `honours.json` | Award cards. `raised` marks the centre card |
+| `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
 | `partners.json` | `type` is `main` or `expo`. `featured` shows a partner in the AI Expo grid (we show 8). A main partner that was also at the Expo can be `featured` too |
 | `workshops.json` | Workshops, oldest first |
 | `moments.json` | Team photos, newest first |
