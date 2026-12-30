@@ -2,6 +2,7 @@
   {
     "id": "ai-expo",
     "name": "AI Expo",
+    "firstDay": "2026-10-01",
     "date": "1 & 3 October 2026",
     "text": "Two days that brought students and partner companies together. Organised and run entirely by IEEE CIS UJ.",
     "stats": [
@@ -16,31 +17,31 @@
     ],
     "photos": [
       {
-        "caption": "Sample photo 1",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 2",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 3",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 4",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 5",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
@@ -56,6 +57,7 @@
   {
     "id": "ai-week",
     "name": "AI Week",
+    "firstDay": "2025-09-14",
     "date": "14–18 September 2025",
     "text": "Five days of workshops, expert sessions and panels.",
     "stats": [
@@ -70,31 +72,31 @@
     ],
     "photos": [
       {
-        "caption": "Sample photo 1",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 2",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 3",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 4",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null
       },
       {
-        "caption": "Sample photo 5",
+        "caption": "",
         "photo": "",
         "width": null,
         "height": null

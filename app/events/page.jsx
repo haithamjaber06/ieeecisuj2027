@@ -1,6 +1,7 @@
 import EventBlock from "@/components/EventBlock/EventBlock";
 import PageHead from "@/components/PageHead/PageHead";
-import { events } from "@/lib/content";
+import Timeline from "@/components/Timeline/Timeline";
+import { events, timeline } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./page.module.css";
 
@@ -25,11 +26,20 @@ export default function EventsPage() {
             {event.name} <span>{yearOf(event.date)}</span>
           </a>
         ))}
+        {timeline.length > 0 && <a href="#earlier">Earlier events</a>}
       </nav>
 
       {events.map((event, i) => (
         <EventBlock key={event.id} event={event} seed={11 + i * 13} />
       ))}
+
+      {timeline.length > 0 && (
+        <section id="earlier" className={styles.earlier} aria-labelledby="earlier-title">
+          <p className="kicker">Earlier events</p>
+          <h2 id="earlier-title">How we got here.</h2>
+          <Timeline events={timeline} />
+        </section>
+      )}
     </div>
   );
 }

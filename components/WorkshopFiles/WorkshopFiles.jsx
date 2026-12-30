@@ -9,6 +9,9 @@ const BOX_DEPTH = 44; // the space the folders share, front to back
 
 const twoDigits = (number) => String(number).padStart(2, "0");
 
+const countOf = ({ workshops }) =>
+  `${workshops.length} ${workshops.length === 1 ? "workshop" : "workshops"}`;
+
 const colorsOf = (i) => {
   const color = (i % FOLDER_COLORS) + 1;
   return {
@@ -18,25 +21,33 @@ const colorsOf = (i) => {
   };
 };
 
-// The 3D box of workshop folders, and the card that shows the chosen one.
-// The files change by themselves until the visitor picks one.
-export default function WorkshopFiles({ workshops }) {
+// The 3D box with one folder per category, and the card that lists the chosen folder's workshops.
+// The folders change by themselves until the visitor picks one.
+export default function WorkshopFiles({ folders }) {
   const area = useRef(null);
   const [selected, setSelected] = useState(0);
+  const [openTitle, setOpenTitle] = useState(null); // the workshop whose description is open
   const [touched, setTouched] = useState(false); // true after the visitor's first click or tap
 
-  const count = workshops.length;
+  const count = folders.length;
   const several = count > 1;
   const showNext = () => setSelected((i) => (i + 1) % count);
 
   const pick = (i) => {
     setTouched(true);
+    setOpenTitle(null);
     setSelected(i);
   };
 
   const pickNext = () => {
     setTouched(true);
+    setOpenTitle(null);
     showNext();
+  };
+
+  const toggle = (title) => {
+    setTouched(true);
+    setOpenTitle((old) => (old === title ? null : title));
   };
 
   useAutoStep(area, showNext, { delay: 3800, enabled: several && !touched });
@@ -58,13 +69,13 @@ export default function WorkshopFiles({ workshops }) {
           </div>
 
           <div className={styles.folders}>
-            {workshops.map((workshop, i) => (
+            {folders.map((folder, i) => (
               <Folder
                 key={i}
                 type={several ? "button" : undefined}
                 className={styles.folder}
                 data-place={i === selected ? "open" : i < selected ? "before" : "after"}
-                aria-label={several ? `Open workshop file: ${workshop.title}` : undefined}
+                aria-label={several ? `Open folder: ${folder.name}` : undefined}
                 aria-pressed={several ? i === selected : undefined}
                 aria-hidden={several ? undefined : true}
                 onClick={several ? () => pick(i) : undefined}
@@ -76,11 +87,11 @@ export default function WorkshopFiles({ workshops }) {
                 }}
               >
                 <span className={styles.tab}>
-                  {twoDigits(i + 1)} / {workshop.shortTitle}
+                  {twoDigits(i + 1)} / {folder.shortName}
                 </span>
                 <span className={styles.sheet} />
-                <span className={styles.label}>Workshop · {twoDigits(i + 1)}</span>
-                <span className={styles.name}>{workshop.title}</span>
+                <span className={styles.label}>{countOf(folder)}</span>
+                <span className={styles.name}>{folder.name}</span>
               </Folder>
             ))}
           </div>
@@ -88,7 +99,7 @@ export default function WorkshopFiles({ workshops }) {
           <Front
             type={several ? "button" : undefined}
             className={`${styles.face} ${styles.front}`}
-            aria-label={several ? "Show the next workshop file" : undefined}
+            aria-label={several ? "Show the next folder" : undefined}
             onClick={several ? pickNext : undefined}
           >
             <span className={styles.handle} />
@@ -96,7 +107,7 @@ export default function WorkshopFiles({ workshops }) {
             {several && (
               <span className={styles.cta}>
                 <HandIcon />
-                Next file
+                Next folder
               </span>
             )}
           </Front>
@@ -107,7 +118,7 @@ export default function WorkshopFiles({ workshops }) {
             <HandIcon />
             <span>
               <span className={styles.click}>Click</span>
-              <span className={styles.tap}>Tap</span> the box to pull <b>the next file</b>
+              <span className={styles.tap}>Tap</span> the box to pull <b>the next folder</b>
             </span>
           </p>
         )}
@@ -115,27 +126,53 @@ export default function WorkshopFiles({ workshops }) {
 
       <div className={styles.card} style={colorsOf(selected)}>
         <p className={`mono ${styles.cardTab}`} aria-hidden="true">
-          {twoDigits(selected + 1)} / {workshops[selected].shortTitle}
+          {twoDigits(selected + 1)} / {folders[selected].shortName}
         </p>
         <div className={styles.cardBody}>
           {/* All the texts share one spot, so the card always fits the longest one and never jumps.
               Changes are read aloud only after the visitor starts choosing files. */}
           <div className={styles.texts} aria-live={touched ? "polite" : "off"}>
-            {workshops.map((workshop, i) => (
-              <article key={i} data-shown={i === selected || undefined}>
-                <p className="kicker">{workshop.date}</p>
-                <h2>{workshop.title}</h2>
-                <p className={styles.description}>{workshop.description}</p>
+            {folders.map((folder, i) => (
+              <article key={folder.name} data-shown={i === selected || undefined}>
+                <p className="kicker">{countOf(folder)}</p>
+                <h2>{folder.name}</h2>
+                <ul className={styles.list}>
+                  {folder.workshops.map((workshop, j) => {
+                    const open = openTitle === workshop.title;
+                    const id = `workshop-${i}-${j}`;
+                    return (
+                      <li key={workshop.title} data-open={open || undefined}>
+                        <h3>
+                          <button
+                            type="button"
+                            aria-expanded={open}
+                            aria-controls={id}
+                            onClick={() => toggle(workshop.title)}
+                          >
+                            <span>
+                              {workshop.title}
+                              <small>{workshop.date}</small>
+                            </span>
+                            <i className={styles.icon} aria-hidden="true" />
+                          </button>
+                        </h3>
+                        <p id={id} hidden={!open}>
+                          {workshop.description}
+                        </p>
+                      </li>
+                    );
+                  })}
+                </ul>
               </article>
             ))}
           </div>
           {several && (
             <div className={styles.cardFoot}>
               <span className="mono">
-                File {twoDigits(selected + 1)} of {twoDigits(count)}
+                Folder {twoDigits(selected + 1)} of {twoDigits(count)}
               </span>
               <button type="button" onClick={pickNext}>
-                Next file →
+                Next folder →
               </button>
             </div>
           )}

@@ -2,7 +2,7 @@ import MomentsScreen from "@/components/MomentsScreen/MomentsScreen";
 import PageHead from "@/components/PageHead/PageHead";
 import Section from "@/components/Section/Section";
 import WorkshopFiles from "@/components/WorkshopFiles/WorkshopFiles";
-import { moments, workshops } from "@/lib/content";
+import { moments, workshopFolders } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./page.module.css";
 
@@ -12,17 +12,17 @@ export const metadata = pageMetadata({
 });
 
 export default function WorkshopsPage() {
-  const hasWorkshops = workshops.length > 0;
+  const hasWorkshops = workshopFolders.length > 0;
 
   return (
     <div className="wrap">
       <Section className={styles.files}>
         <PageHead kicker="The archive" title="The workshop files.">
           {hasWorkshops
-            ? "Every workshop, filed away. Pull one out to read it."
+            ? "Every workshop, filed by topic. Pull out a folder, then open a workshop to read it."
             : "New workshops are coming soon."}
         </PageHead>
-        {hasWorkshops && <WorkshopFiles workshops={workshops} />}
+        {hasWorkshops && <WorkshopFiles folders={workshopFolders} />}
       </Section>
 
       {moments.length > 0 && (

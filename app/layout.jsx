@@ -1,7 +1,9 @@
 import { Bebas_Neue, Inter } from "next/font/google";
+import BehindWebsite from "@/components/BehindWebsite/BehindWebsite";
 import Eid from "@/components/Eid/Eid";
 import Footer from "@/components/Footer/Footer";
 import Nav from "@/components/Nav/Nav";
+import { webmaster } from "@/lib/content";
 import { pageMetadata, SITE_NAME } from "@/lib/metadata";
 import "@/styles/tokens.css";
 import "@/styles/globals.css";
@@ -41,6 +43,9 @@ export default function RootLayout({ children }) {
         <Nav />
         <main id="content" tabIndex={-1}>
           {children}
+          <div className="wrap">
+            <BehindWebsite webmaster={webmaster} />
+          </div>
         </main>
         <Footer />
         <Eid />

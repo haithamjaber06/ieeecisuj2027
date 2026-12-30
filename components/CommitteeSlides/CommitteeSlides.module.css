@@ -6,7 +6,7 @@
   padding: 88px 0 96px;
 }
 
-.main h1 {
+.title {
   margin: 10px 0 32px;
   font-family: var(--display);
   font-size: clamp(52px, 6vw, 88px);

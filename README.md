@@ -35,20 +35,21 @@ On Windows, a local build of the site shows a few 404 messages for `__PAGE__.txt
 
 ## Edit the content
 
-Change the files in `content/`, not the code. **What's there now is sample content** until the real content is imported.
+Change the files in `content/`, not the code. People, stars, workshops, team moments and all photos are empty until they're imported from the Google Sheet. **Don't add people by hand.** An empty section hides itself.
 
 | File | What it holds |
 |---|---|
 | `site.json` | Email, year, social links, join form settings. An empty link hides its icon |
-| `people.json` | Committee and leaders. `group` is `committee` or `leader`; leaders also need a `team` |
-| `webmaster.json` | "Behind the website" on the Team page. The next web master changes the name, bio, photo and `led` list here |
+| `people.json` | The advisor, committee and leaders. `group` is `advisor` (one person), `committee` or `leader`; leaders also need a `team` |
+| `webmaster.json` | "Behind the website" at the end of every page. The next web master changes the name, bio, photo and `led` list here |
 | `teams.json` | The eight teams, one per layer of the chip on Home, so there must be exactly eight. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` |
-| `stars.json` | Stars of the Month. An empty `people` list hides the section |
-| `events.json` | Big events, newest first. Each has a `partners` or a `programme` list |
+| `stars.json` | Stars of the Month, on Home and Team. An empty `people` list hides the section |
+| `events.json` | Big events. Each has a `partners` or a `programme` list |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
 | `partners.json` | `type` is `main` or `expo`. `featured` shows a partner in the AI Expo grid (we show 8). A main partner that was also at the Expo can be `featured` too |
-| `workshops.json` | Workshops, oldest first |
-| `moments.json` | Team photos, newest first |
+| `timeline.json` | "Earlier events" on the Events page, with one photo each (in `public/photos/events/`) |
+| `workshops.json` | Workshops. `category` picks the folder. The categories are listed in `lib/content.js`, and a wrong one stops the build |
+| `moments.json` | Team photos, newest first. `date` is only for sorting and isn't shown |
 | `faq.json` | `category` is `General`, `Membership`, `Events` or `Technical` |
 | `stats.json` | The numbers on Home |
 | `chip.json` | The chip section on Home. It needs exactly four modules |
@@ -56,6 +57,7 @@ Change the files in `content/`, not the code. **What's there now is sample conte
 - `photo` and `logo` are file names. Leave them as `""` to show a placeholder. If a file is missing, the build prints a warning and the site shows the placeholder.
 - `width` and `height` are the image's size in pixels.
 - People are shown by `order`, lowest first.
+- Events and workshops are sorted by `firstDay` (like `2026-10-01`). It isn't shown on the site; `date` is.
 - A leader or star with a wrong team `id` stops the build and tells you which file to fix.
 
 ## Make a change

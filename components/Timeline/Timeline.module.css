@@ -1,0 +1,133 @@
+/* The line and its dots sit in the middle, with the text and photo on either side.
+   On phones the line moves to the left and everything stacks beside it. */
+.list {
+  --line: 50%; /* where the line is, from the left */
+  position: relative;
+  display: grid;
+  gap: 88px;
+  padding: 24px 0;
+  list-style: none;
+}
+
+/* The empty line, and the bright one that fills it */
+.list::before,
+.list::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--line) - 1px);
+  width: 2px;
+  background: var(--rule);
+}
+
+.list::after {
+  background: linear-gradient(180deg, var(--blue), var(--sky));
+  transform-origin: top;
+}
+
+.item {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 112px;
+  align-items: center;
+}
+
+/* Every second event swaps sides */
+.item:nth-child(even) .text {
+  order: 1;
+}
+
+/* The dot */
+.item::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: var(--line);
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  border: 3px solid var(--bg);
+  border-radius: 50%;
+  background: var(--sky);
+  box-shadow: 0 0 0 2px var(--sky);
+  transform: translate(-50%, -50%);
+}
+
+.text h3 {
+  margin: 10px 0 12px;
+  font-family: var(--display);
+  font-size: clamp(38px, 4.4vw, 60px);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.text p:last-child {
+  max-width: 46ch;
+  color: var(--soft);
+}
+
+.photo {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--photo-bg);
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .list {
+    --line: 9px;
+    gap: 64px;
+  }
+
+  .item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding-left: 38px;
+  }
+
+  .item:nth-child(even) .text {
+    order: 0;
+  }
+
+  .item::before {
+    top: 9px;
+  }
+}
+
+/* Fill the line and light the dots when they pass a point 60% down the screen.
+   Browsers without this feature, and visitors who prefer less motion, see the full line. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .list::after {
+      animation: fill linear both;
+      animation-timeline: --events;
+    }
+
+    .list {
+      view-timeline: --events block;
+      view-timeline-inset: 59% 40%;
+    }
+
+    .item::before {
+      animation: light linear both;
+      animation-timeline: view(block 59% 40%);
+    }
+  }
+}
+
+@keyframes fill {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes light {
+  from {
+    background: var(--bg);
+    box-shadow: 0 0 0 2px var(--rule);
+  }
+}

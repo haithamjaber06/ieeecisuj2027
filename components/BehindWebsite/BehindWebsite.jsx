@@ -3,7 +3,7 @@ import Section from "@/components/Section/Section";
 import CodePortrait from "./CodePortrait";
 import styles from "./BehindWebsite.module.css";
 
-// The web master's spot at the end of the Team page. Everything comes from content/webmaster.json.
+// The web master's spot at the end of every page (it's in app/layout.jsx). Everything comes from content/webmaster.json.
 export default function BehindWebsite({ webmaster }) {
   return (
     <Section className={styles.section} aria-labelledby="behind-website">

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "uj-hackathon-2024",
+    "name": "UJ Hackathon 2024",
+    "firstDay": "2024-11-23",
+    "date": "23 November 2024",
+    "text": "Chapter teams placed third in both the Generative AI and Game Development tracks at the university hackathon.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "ai-in-astronomy",
+    "name": "AI in Astronomy",
+    "firstDay": "2023-12-28",
+    "date": "28 December 2023",
+    "text": "Students explored how astronomers use AI to classify celestial objects and interpret large telescope datasets.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "introductory-event-on-ai",
+    "name": "Introductory Event on AI",
+    "firstDay": "2023-10-27",
+    "date": "27 October 2023",
+    "text": "A beginner session introduced students to machine learning and its applications in healthcare, finance and transportation.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "responsible-ai",
+    "name": "Responsible AI",
+    "firstDay": "2023-05-31",
+    "date": "31 May 2023",
+    "text": "Baha Rabbah led a discussion on fairness, privacy and accountability in AI systems.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "data-science-applied-to-marketing",
+    "name": "Data Science Applied to Marketing",
+    "firstDay": "2023-01-06",
+    "date": "6 January 2023",
+    "text": "Participants explored how customer segmentation and predictive models guide marketing decisions and campaign evaluation.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "eye-on-ai",
+    "name": "Eye on AI",
+    "firstDay": "2023-01-03",
+    "date": "3 January 2023",
+    "text": "Osama Fityan discussed emerging AI applications and their implications for work across several industries.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "launch-of-the-ieee-cis-uj-chapter",
+    "name": "Launch of the IEEE CIS UJ Chapter",
+    "firstDay": "2022-11-15",
+    "date": "15 November 2022",
+    "text": "Students, faculty and industry representatives met to launch the chapter and explore opportunities for research and technical training.",
+    "photo": "",
+    "width": null,
+    "height": null
+  }
+]
