@@ -1,14 +1,17 @@
+/* --columns: how many logos fit in a row. A last row that isn't full is centered. */
 .wall {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  --columns: 4;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1px;
-  border: 1px solid var(--rule);
-  border-radius: 12px;
-  overflow: hidden;
+  padding: 1px; /* room for the outer lines */
   list-style: none;
 }
 
 .wall li {
+  flex: none;
+  width: calc((100% - (var(--columns) - 1) * 1px) / var(--columns));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -43,7 +46,7 @@
 
 @media (max-width: 900px) {
   .wall {
-    grid-template-columns: 1fr 1fr;
+    --columns: 2;
   }
 
   .wall li {

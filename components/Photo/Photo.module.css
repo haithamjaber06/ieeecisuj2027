@@ -10,6 +10,11 @@
   object-fit: cover;
 }
 
+/* People photos have their background removed, so they get a plain one here */
+.person {
+  background: var(--person-bg);
+}
+
 .placeholder {
   background: var(--photo-bg);
 }

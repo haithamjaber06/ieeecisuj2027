@@ -9,7 +9,9 @@ const twoDigits = (number) => String(number).padStart(2, "0");
 
 // The committee: one person in the main spot, and everyone else as smaller cards beside it.
 // Picking a card, or using the buttons, puts that person in the main spot.
-export default function CommitteeSlides({ people }) {
+// first: true when this is the first section on the page, so its title is the page's main heading
+export default function CommitteeSlides({ people, first = false }) {
+  const Title = first ? "h1" : "h2";
   const picture = useRef(null);
   const [selected, setSelected] = useState(0);
 
@@ -27,8 +29,8 @@ export default function CommitteeSlides({ people }) {
   return (
     <div className={styles.area} data-single={!several || undefined}>
       <div className={styles.main}>
-        <p className="kicker">Meet the team</p>
-        <h1>The committee.</h1>
+        {first && <p className="kicker">Meet the team</p>}
+        <Title className={styles.title}>The committee.</Title>
         <div ref={picture} className={styles.picture}>
           {/* The key makes React start fresh for each person, so a missing photo gets a new drawing */}
           <Photo

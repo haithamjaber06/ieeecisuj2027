@@ -15,6 +15,7 @@
   --on-sky: #04121a; /* text on light blue */
   --blue-dark: #0f4f78; /* dots on blue photo placeholders */
   --photo-bg: #0c1424; /* behind photos and placeholders */
+  --person-bg: #E6EAF0; /* behind people photos with no background */
 
   /* Workshop file box */
   --box-front: #123c66;

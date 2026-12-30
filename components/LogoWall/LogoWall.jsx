@@ -1,7 +1,7 @@
 import PartnerLogo from "@/components/PartnerLogo/PartnerLogo";
 import styles from "./LogoWall.module.css";
 
-// The grid of AI Expo partner logos. A partner without a logo shows its name.
+// A grid of partner logos, any number of them. It gets taller as partners are added. A partner without a logo shows its name.
 export default function LogoWall({ partners }) {
   return (
     <ul className={styles.wall}>

@@ -14,7 +14,7 @@ export default function Photo({ photo, alt, kind = "group", seed = 1, filled = f
     // Photos are already optimized, so a normal <img> is enough.
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      className={styles.photo}
+      className={`${styles.photo} ${kind === "person" ? styles.person : ""}`}
       src={photo.src}
       alt={alt}
       width={photo.width ?? undefined}
