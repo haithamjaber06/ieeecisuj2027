@@ -46,7 +46,7 @@ Change the files in `content/`, not the code. People, stars, workshops, team mom
 | `stars.json` | Stars of the Month, on Home and Team. An empty `people` list hides the section |
 | `events.json` | Big events. Each has a `partners` or a `programme` list |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
-| `partners.json` | `type` is `main` or `expo`. `featured` shows a partner in the AI Expo grid (we show 8). A main partner that was also at the Expo can be `featured` too |
+| `partners.json` | `showIn` lists where a partner appears: `main` (a card, which also needs `category` and `text`), `expo` and `week` (the logo grids). A partner can be in several. The grids show every partner and grow by themselves |
 | `timeline.json` | "Earlier events" on the Events page, with one photo each (in `public/photos/events/`) |
 | `workshops.json` | Workshops. `category` picks the folder. The categories are listed in `lib/content.js`, and a wrong one stops the build |
 | `moments.json` | Team photos, newest first. `date` is only for sorting and isn't shown |

@@ -25,12 +25,13 @@
   list-style: none;
 }
 
-.expo {
+/* AI Expo and AI Week partners */
+.event {
   padding: 56px 0 40px;
   border-top: 1px solid var(--rule);
 }
 
-.expo h2 {
+.event h2 {
   margin-bottom: 28px;
   font-family: var(--display);
   font-size: clamp(40px, 4.4vw, 64px);

@@ -1,32 +1,36 @@
 [
   {
     "name": "Realsoft",
-    "type": "expo",
-    "featured": true,
+    "showIn": [
+      "expo"
+    ],
     "logo": "",
     "width": null,
     "height": null
   },
   {
     "name": "Jiosk",
-    "type": "expo",
-    "featured": true,
+    "showIn": [
+      "expo"
+    ],
     "logo": "",
     "width": null,
     "height": null
   },
   {
     "name": "SmartCell",
-    "type": "expo",
-    "featured": true,
+    "showIn": [
+      "expo"
+    ],
     "logo": "",
     "width": null,
     "height": null
   },
   {
     "name": "Gitrdy",
-    "type": "expo",
-    "featured": true,
+    "showIn": [
+      "expo"
+    ],
     "logo": "",
     "width": null,
     "height": null
