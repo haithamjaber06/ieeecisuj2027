@@ -35,7 +35,7 @@ On Windows, a local build of the site shows a few 404 messages for `__PAGE__.txt
 
 ## Edit the content
 
-Change the files in `content/`, not the code. People, stars, workshops, team moments and all photos are empty until they're imported from the Google Sheet. **Don't add people by hand.** An empty section hides itself.
+Change the files in `content/`, not the code. Workshops, team moments and most photos are still to be added. An empty section hides itself.
 
 | File | What it holds |
 |---|---|
@@ -44,6 +44,7 @@ Change the files in `content/`, not the code. People, stars, workshops, team mom
 | `webmaster.json` | "Behind the website" at the end of every page. The next web master changes the name, bio, photo and `led` list here |
 | `teams.json` | The eight teams, one per layer of the chip on Home, so there must be exactly eight. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` |
 | `stars.json` | Stars of the Month, on Home and Team. An empty `people` list hides the section |
+| `leader-of-the-month.json` | The leader whose card comes first and stands out on Team. They are also the first card in the Stars of the Month deck, if `month` is the same as in `stars.json`. `name` must match a leader in `people.json`. Set `name` to `""` if there is none |
 | `events.json` | Big events. Each has a `partners` or a `programme` list. An optional `highlight` (`label`, `title`, `text`, `points`) shows a big part of the event above the photos, like the AI Research Contest |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
 | `partners.json` | `showIn` lists where a partner appears: `main` (a card, which also needs `category` and `text`), `expo` and `week` (the logo grids). A partner can be in several. The grids show every partner and grow by themselves |
