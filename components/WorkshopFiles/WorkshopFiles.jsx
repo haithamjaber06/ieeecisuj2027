@@ -5,7 +5,7 @@ import { useAutoStep } from "@/hooks/useAutoStep";
 import styles from "./WorkshopFiles.module.css";
 
 const FOLDER_COLORS = 7; // --folder-1 to --folder-7 in styles/tokens.css, then they repeat
-const BOX_DEPTH = 44; // the space the folders share, front to back
+const FOLDER_SPACE = 0.846; // how much of the box's depth (--d) the folders share, front to back
 
 const twoDigits = (number) => String(number).padStart(2, "0");
 
@@ -83,7 +83,9 @@ export default function WorkshopFiles({ folders }) {
                   ...colorsOf(i),
                   "--tab-left": `${(i * 11) % 64}%`,
                   // The first folder is at the front. A single folder sits in the middle.
-                  "--z": several ? `${BOX_DEPTH / 2 - i * (BOX_DEPTH / (count - 1))}cqw` : "0cqw",
+                  "--z": several
+                    ? `calc(var(--d) * ${FOLDER_SPACE * (0.5 - i / (count - 1))})`
+                    : "0px",
                 }}
               >
                 <span className={styles.tab}>
