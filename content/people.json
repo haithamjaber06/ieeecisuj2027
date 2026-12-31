@@ -1,1 +1,208 @@
-[]
+[
+  {
+    "name": "Osama Hijjawi",
+    "role": "Chairman",
+    "group": "committee",
+    "bio": "Osama Hijjawi, Chair of IEEE CIS UJ, drives strategic growth, builds high-performing teams, empowers future leaders, and transforms innovative ideas into meaningful impact.",
+    "order": 1,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/osama-alhijjawi-795651356"
+    }
+  },
+  {
+    "name": "Mayar Al-Ahmad",
+    "role": "Vice chair",
+    "group": "committee",
+    "bio": "Cybersecurity student at the University of Jordan and Vice Chair of IEEE CIS UJ, passionate about leadership, technology, community engagement, and creating meaningful opportunities for students.",
+    "order": 2,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/mayar-al-ahmad-153b5338b"
+    }
+  },
+  {
+    "name": "Jury Hyasat",
+    "role": "Secretary",
+    "group": "committee",
+    "bio": "An Industrial Engineering student who enjoys exploring new ideas, thinking creatively, and taking on new challenges. Passionate about leadership, collaboration, and continuous growth, both personally and professionally.",
+    "order": 3,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/jury-hyasat-17b1642b1"
+    }
+  },
+  {
+    "name": "Haitham Jaber",
+    "role": "Web master",
+    "group": "committee",
+    "bio": "CIS student focused on software engineering. I design, build and deploy full-stack web apps with Python, Java, JavaScript, React and SQL. If it has a front end, a back end or a bug, I’m on it.",
+    "order": 4,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/haitham-jaber-6a06a832b/"
+    }
+  },
+  {
+    "name": "Jude Naimat",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "technical",
+    "bio": "AI student, Data Analyst, Instructor, and UI/UX Designer with professional experience and hands-on machine learning projects, turning curiosity into innovation and knowledge into impact.",
+    "order": 5,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/judenaimat"
+    }
+  },
+  {
+    "name": "Heba Alashqar",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "research",
+    "bio": "Artificial Intelligence student at the University of Jordan who is passionate about scientific research, problem-solving, and developing innovative AI solutions with real-world impact.",
+    "order": 6,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/heba-alashqar-750483322"
+    }
+  },
+  {
+    "name": "Ranim Obeid",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "event-management",
+    "bio": "Data science student and event management leader at the IEEE CIS Student Branch, passionate about combining technical innovation with impactful, community-driven student tech experiences.",
+    "order": 7,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/ranim-obeid-3793b2260"
+    }
+  },
+  {
+    "name": "Al Mohtady Bellah Al-Atailat",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "event-management",
+    "bio": "Cybersecurity student and Event Management Leader. Organizes campus events, student initiatives and team activities.",
+    "order": 8,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/mohtadysami"
+    }
+  },
+  {
+    "name": "Sadeen Awamleh",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "social-media",
+    "bio": "CIS student who is passionate about social media and innovation, with strong leadership and communication skills, driven to learn, connect, and inspire.",
+    "order": 9,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/sadeenawamleh-%D8%B3%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84%D9%87-"
+    }
+  },
+  {
+    "name": "Jood Otoom",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "social-media",
+    "bio": "Marketing student passionate about digital marketing, content creation, and social media management, with experience in leadership, marketing projects, and hairstyling.",
+    "order": 10,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/joodatoom"
+    }
+  },
+  {
+    "name": "Yasmeen Qaddadeh",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "member-development",
+    "bio": "A Business Information Technology student passionate about technology, creativity, and meaningful impact. Enjoys learning, collaborating, and turning ideas into positive change.",
+    "order": 11,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/yasmeen-qaddadeh-07b29b354"
+    }
+  },
+  {
+    "name": "Mohammad Altanieb",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "member-development",
+    "bio": "Computer Information Systems student passionate about software engineering, problem-solving, and continuous learning. Eager to develop technical skills, collaborate with others, and build meaningful solutions.",
+    "order": 12,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/mohammad-altanieb-b28095389"
+    }
+  },
+  {
+    "name": "Saja Malkawi",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "marketing",
+    "bio": "Dentistry student who’s passionate about marketing, content creation, and social media. Bringing creativity, ambition and curiosity for new opportunities and connections.",
+    "order": 13,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/saja-malkawi-8a004740b"
+    }
+  },
+  {
+    "name": "Maria Fakhouri",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "public-relations",
+    "bio": "I am a Clinical Psychology student and Public Relations Leader, passionate about communication, leadership, and making a positive impact.",
+    "order": 14,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/maria-fakhouri-658a32333"
+    }
+  },
+  {
+    "name": "Layan Alfakhoury",
+    "role": "Team leader",
+    "group": "leader",
+    "team": "public-relations",
+    "bio": "AI student who’s curious about how things work, loves trying new things, enjoys a good challenge, and is always up for learning something new.",
+    "order": 15,
+    "photo": "",
+    "width": null,
+    "height": null,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/layan-alfakhoury"
+    }
+  }
+]

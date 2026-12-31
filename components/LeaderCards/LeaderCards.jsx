@@ -19,13 +19,13 @@ export default function LeaderCards({ leaders }) {
     <section className={styles.section} aria-labelledby="leaders">
       <div className={styles.head}>
         <h2 id="leaders">
-          {inWords(people)} {people === 1 ? "person" : "people"},<br />
+          {inWords(people)} {people === 1 ? "leader" : "leaders"},<br />
           {inWords(teams).toLowerCase()} {teams === 1 ? "team" : "teams"},<br />
           <em>one chapter.</em>
         </h2>
         <p>
-          The volunteers behind every workshop, post and event. No titles needed, just the person
-          and the part they play. Hover or tap a card to meet them.
+          The people who lead the teams behind every workshop, post and event. Hover or tap a card
+          to meet them.
         </p>
       </div>
       <ul className={styles.row}>

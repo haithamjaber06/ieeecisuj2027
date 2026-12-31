@@ -26,7 +26,7 @@ export default function PersonCard({ person, index, text }) {
       </span>
       <Summary className={styles.name}>
         <b>{person.name}</b>
-        <span>{person.teamName}</span>
+        <span>{person.teamName} leader</span>
       </Summary>
       <Details className={styles.text}>{text}</Details>
     </RevealCard>
