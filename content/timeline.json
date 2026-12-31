@@ -5,9 +5,9 @@
     "firstDay": "2026-03-07",
     "date": "7 March 2026",
     "text": "Volunteers hosted an iftar for orphaned children, with group games, colouring, bracelet and lantern making, and gifts to end the evening.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "ramadan-iftar-2026.webp",
+    "width": 1400,
+    "height": 933
   },
   {
     "id": "zarqa-university-2025",
@@ -15,9 +15,9 @@
     "firstDay": "2025-12-22",
     "date": "22 December 2025",
     "text": "Invited to the Creative Student Conference, the chapter presented its work to students and earned a plaque of honour for its community contributions.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "zarqa-university-2025.webp",
+    "width": 1103,
+    "height": 942
   },
   {
     "id": "ieee-day-2025",
@@ -25,9 +25,9 @@
     "firstDay": "2025-11-20",
     "date": "20 November 2025",
     "text": "An interactive “Spin & Win” booth welcomed students with AI image guessing, speed-typing challenges and a networking corner.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "ieee-day-2025.webp",
+    "width": 1400,
+    "height": 788
   },
   {
     "id": "uj-hackathon-2024",
@@ -35,9 +35,9 @@
     "firstDay": "2024-11-23",
     "date": "23 November 2024",
     "text": "Chapter teams placed third in both the Generative AI and Game Development tracks at the university hackathon.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "uj-hackathon-2024.webp",
+    "width": 1400,
+    "height": 671
   },
   {
     "id": "ai-in-astronomy",
@@ -45,9 +45,9 @@
     "firstDay": "2023-12-28",
     "date": "28 December 2023",
     "text": "Students explored how astronomers use AI to classify celestial objects and interpret large telescope datasets.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "ai-in-astronomy.webp",
+    "width": 1400,
+    "height": 602
   },
   {
     "id": "introductory-event-on-ai",
@@ -55,9 +55,9 @@
     "firstDay": "2023-10-27",
     "date": "27 October 2023",
     "text": "A beginner session introduced students to machine learning and its applications in healthcare, finance and transportation.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "introductory-event-on-ai.webp",
+    "width": 1080,
+    "height": 809
   },
   {
     "id": "responsible-ai",
@@ -65,9 +65,9 @@
     "firstDay": "2023-05-31",
     "date": "31 May 2023",
     "text": "Baha Rabbah led a discussion on fairness, privacy and accountability in AI systems.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "responsible-ai.webp",
+    "width": 1400,
+    "height": 910
   },
   {
     "id": "data-science-applied-to-marketing",
@@ -75,9 +75,9 @@
     "firstDay": "2023-01-06",
     "date": "6 January 2023",
     "text": "Participants explored how customer segmentation and predictive models guide marketing decisions and campaign evaluation.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "data-science-applied-to-marketing.webp",
+    "width": 1400,
+    "height": 910
   },
   {
     "id": "eye-on-ai",
@@ -85,9 +85,9 @@
     "firstDay": "2023-01-03",
     "date": "3 January 2023",
     "text": "Osama Fityan discussed emerging AI applications and their implications for work across several industries.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "eye-on-ai.webp",
+    "width": 1400,
+    "height": 910
   },
   {
     "id": "launch-of-the-ieee-cis-uj-chapter",
@@ -95,8 +95,8 @@
     "firstDay": "2022-11-15",
     "date": "15 November 2022",
     "text": "Students, faculty and industry representatives met to launch the chapter and explore opportunities for research and technical training.",
-    "photo": "",
-    "width": null,
-    "height": null
+    "photo": "launch-of-the-ieee-cis-uj-chapter.webp",
+    "width": 1400,
+    "height": 789
   }
 ]

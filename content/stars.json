@@ -5,17 +5,18 @@
       "name": "Tala Ibrahim Hasan",
       "team": "social-media",
       "reason": "Recognized for their active participation in booths, event photography, and consistent engagement with the team throughout the month.",
-      "photo": "",
-      "width": null,
-      "height": null
+      "photo": "tala-ibrahim-hasan.webp",
+      "width": 900,
+      "height": 899
     },
     {
       "name": "Abdulaziz Alzubaidi",
       "team": "social-media",
       "reason": "Recognized for their active participation in booths, event photography, and consistent engagement with the team throughout the month.",
-      "photo": "",
-      "width": null,
-      "height": null
+      "photo": "abdulaziz-alzubaidi.webp",
+      "width": 720,
+      "height": 900,
+      "focus": "50% 0%"
     },
     {
       "name": "Jana Frehat",
@@ -29,25 +30,25 @@
       "name": "Ghaida’a Aldajaa",
       "team": "event-management",
       "reason": "We’re excited to recognize Ghaida’a Aldajaa as a Member of the Month for showing up in every way that counts.",
-      "photo": "",
-      "width": null,
-      "height": null
+      "photo": "ghaidaa-aldajaa.webp",
+      "width": 755,
+      "height": 880
     },
     {
       "name": "Hamza Alkhateeb",
       "team": "event-management",
       "reason": "We’re excited to recognize Hamza Alkhateeb as a Member of the Month for showing up in every way that counts.",
-      "photo": "",
-      "width": null,
-      "height": null
+      "photo": "hamza-alkhateeb.webp",
+      "width": 720,
+      "height": 900
     },
     {
       "name": "Jouber Abadii",
       "team": "event-management",
       "reason": "We’re excited to recognize Jouber Abadii as a Member of the Month for showing up in every way that counts.",
-      "photo": "",
-      "width": null,
-      "height": null
+      "photo": "jouber-abadii.webp",
+      "width": 720,
+      "height": 900
     }
   ]
 }

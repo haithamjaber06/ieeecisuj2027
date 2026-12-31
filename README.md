@@ -35,7 +35,7 @@ On Windows, a local build of the site shows a few 404 messages for `__PAGE__.txt
 
 ## Edit the content
 
-Change the files in `content/`, not the code. Workshops, team moments and most photos are still to be added. An empty section hides itself.
+Change the files in `content/`, not the code. An empty section hides itself.
 
 | File | What it holds |
 |---|---|
@@ -45,7 +45,7 @@ Change the files in `content/`, not the code. Workshops, team moments and most p
 | `teams.json` | The eight teams, one per layer of the chip on Home, so there must be exactly eight. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` |
 | `stars.json` | Stars of the Month, on Home and Team. An empty `people` list hides the section |
 | `leader-of-the-month.json` | The leader whose card comes first and stands out on Team. They are also the first card in the Stars of the Month deck, if `month` is the same as in `stars.json`. `name` must match a leader in `people.json`. Set `name` to `""` if there is none |
-| `events.json` | Big events. Each has a `partners` or a `programme` list. An optional `highlight` (`label`, `title`, `text`, `points`) shows a big part of the event above the photos, like the AI Research Contest |
+| `events.json` | Big events. Each has a `partners` or a `programme` list. An optional `highlight` (`label`, `title`, `text`, `points`) shows a big part of the event above the photos, like the AI Research Contest. `homePhoto` is the photo on Home, one of the event's own `photos`; without it, Home shows the first one |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
 | `partners.json` | `showIn` lists where a partner appears: `main` (a card, which also needs `category` and `text`), `expo` and `week` (the logo grids). A partner can be in several. The grids show every partner and grow by themselves |
 | `timeline.json` | "Earlier events" on the Events page, with one photo each (in `public/photos/events/`) |
@@ -57,6 +57,18 @@ Change the files in `content/`, not the code. Workshops, team moments and most p
 
 - `photo` and `logo` are file names. Leave them as `""` to show a placeholder. If a file is missing, the build prints a warning and the site shows the placeholder.
 - `width` and `height` are the image's size in pixels.
+- **New photos:** save them as WebP in `public/photos/`, in the folder below, with a lowercase name and hyphens (`ai-expo-1.webp`). Never add the originals, because this repo is public and phone photos can hold their GPS location.
+
+| Folder | Used for | Longest side | Largest file |
+|---|---|---|---|
+| `people/` | Committee | 1280 px, 16:10 | 150 KB |
+| `people/` | Leaders | 900 px, 4:5 | 80 KB |
+| `stars/` | Stars of the Month | 900 px, 4:5 | 80 KB |
+| `events/` | Events and the timeline | 1400 px | 200 KB |
+| `moments/` | Team moments | 1600 px, 16:9 | 250 KB |
+
+- If a face is cut off, add `"focus": "50% 0%"` next to `photo` to keep the top of the photo (`50% 100%` keeps the bottom).
+- Committee and leader photos have a see-through background, and the site puts a light one behind them.
 - People are shown by `order`, lowest first.
 - Events and workshops are sorted by `firstDay` (like `2026-10-01`). It isn't shown on the site; `date` is.
 - A leader or star with a wrong team `id` stops the build and tells you which file to fix.

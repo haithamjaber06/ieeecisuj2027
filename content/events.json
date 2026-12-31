@@ -34,36 +34,37 @@
         }
       ]
     },
+    "homePhoto": "ai-expo-5.webp",
     "photos": [
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "The team behind AI Expo",
+        "photo": "ai-expo-1.webp",
+        "width": 1400,
+        "height": 957
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Panel discussion",
+        "photo": "ai-expo-2.webp",
+        "width": 1400,
+        "height": 933
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Chairwoman’s speech",
+        "photo": "ai-expo-3.webp",
+        "width": 1400,
+        "height": 1051
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Realsoft, diamond sponsor",
+        "photo": "ai-expo-4.webp",
+        "width": 1400,
+        "height": 1050
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Closing the day",
+        "photo": "ai-expo-5.webp",
+        "width": 1400,
+        "height": 788
       }
     ],
     "partners": [
@@ -89,36 +90,37 @@
         "label": "Days"
       }
     ],
+    "homePhoto": "ai-week-2.webp",
     "photos": [
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Congress Day",
+        "photo": "ai-week-1.webp",
+        "width": 1400,
+        "height": 933
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Hackathon, 1st place",
+        "photo": "ai-week-2.webp",
+        "width": 1280,
+        "height": 720
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "The AI Week team",
+        "photo": "ai-week-3.webp",
+        "width": 1280,
+        "height": 960
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Workshop",
+        "photo": "ai-week-4.webp",
+        "width": 960,
+        "height": 1280
       },
       {
-        "caption": "",
-        "photo": "",
-        "width": null,
-        "height": null
+        "caption": "Kernel at AI Week",
+        "photo": "ai-week-5.webp",
+        "width": 1280,
+        "height": 960
       }
     ],
     "programme": [

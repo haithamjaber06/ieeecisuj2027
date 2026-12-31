@@ -5,9 +5,9 @@
     "group": "committee",
     "bio": "Osama Hijjawi, Chair of IEEE CIS UJ, drives strategic growth, builds high-performing teams, empowers future leaders, and transforms innovative ideas into meaningful impact.",
     "order": 1,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "osama-hijjawi.webp",
+    "width": 1280,
+    "height": 800,
     "links": {
       "linkedin": "https://www.linkedin.com/in/osama-alhijjawi-795651356"
     }
@@ -18,9 +18,9 @@
     "group": "committee",
     "bio": "Cybersecurity student at the University of Jordan and Vice Chair of IEEE CIS UJ, passionate about leadership, technology, community engagement, and creating meaningful opportunities for students.",
     "order": 2,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "mayar-al-ahmad.webp",
+    "width": 1280,
+    "height": 800,
     "links": {
       "linkedin": "https://www.linkedin.com/in/mayar-al-ahmad-153b5338b"
     }
@@ -31,9 +31,9 @@
     "group": "committee",
     "bio": "An Industrial Engineering student who enjoys exploring new ideas, thinking creatively, and taking on new challenges. Passionate about leadership, collaboration, and continuous growth, both personally and professionally.",
     "order": 3,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "jury-hyasat.webp",
+    "width": 1280,
+    "height": 800,
     "links": {
       "linkedin": "https://www.linkedin.com/in/jury-hyasat-17b1642b1"
     }
@@ -44,9 +44,9 @@
     "group": "committee",
     "bio": "CIS student focused on software engineering. I design, build and deploy full-stack web apps with Python, Java, JavaScript, React and SQL. If it has a front end, a back end or a bug, I’m on it.",
     "order": 4,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "haitham-jaber.webp",
+    "width": 1280,
+    "height": 800,
     "links": {
       "linkedin": "https://www.linkedin.com/in/haitham-jaber-6a06a832b/"
     }
@@ -58,9 +58,9 @@
     "team": "technical",
     "bio": "AI student, Data Analyst, Instructor, and UI/UX Designer with professional experience and hands-on machine learning projects, turning curiosity into innovation and knowledge into impact.",
     "order": 5,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "jude-naimat.webp",
+    "width": 508,
+    "height": 634,
     "links": {
       "linkedin": "https://www.linkedin.com/in/judenaimat"
     }
@@ -72,9 +72,9 @@
     "team": "research",
     "bio": "Artificial Intelligence student at the University of Jordan who is passionate about scientific research, problem-solving, and developing innovative AI solutions with real-world impact.",
     "order": 6,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "heba-alashqar.webp",
+    "width": 639,
+    "height": 799,
     "links": {
       "linkedin": "https://www.linkedin.com/in/heba-alashqar-750483322"
     }
@@ -86,9 +86,9 @@
     "team": "event-management",
     "bio": "Data science student and event management leader at the IEEE CIS Student Branch, passionate about combining technical innovation with impactful, community-driven student tech experiences.",
     "order": 7,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "ranim-obeid.webp",
+    "width": 520,
+    "height": 649,
     "links": {
       "linkedin": "https://www.linkedin.com/in/ranim-obeid-3793b2260"
     }
@@ -100,9 +100,9 @@
     "team": "event-management",
     "bio": "Cybersecurity student and Event Management Leader. Organizes campus events, student initiatives and team activities.",
     "order": 8,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "al-mohtady-al-atailat.webp",
+    "width": 683,
+    "height": 854,
     "links": {
       "linkedin": "https://www.linkedin.com/in/mohtadysami"
     }
@@ -114,9 +114,9 @@
     "team": "social-media",
     "bio": "CIS student who is passionate about social media and innovation, with strong leadership and communication skills, driven to learn, connect, and inspire.",
     "order": 9,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "sadeen-awamleh.webp",
+    "width": 472,
+    "height": 590,
     "links": {
       "linkedin": "https://www.linkedin.com/in/sadeenawamleh-%D8%B3%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84%D9%87-"
     }
@@ -128,9 +128,9 @@
     "team": "social-media",
     "bio": "Marketing student passionate about digital marketing, content creation, and social media management, with experience in leadership, marketing projects, and hairstyling.",
     "order": 10,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "jood-otoom.webp",
+    "width": 691,
+    "height": 864,
     "links": {
       "linkedin": "https://www.linkedin.com/in/joodatoom"
     }
@@ -142,9 +142,9 @@
     "team": "member-development",
     "bio": "A Business Information Technology student passionate about technology, creativity, and meaningful impact. Enjoys learning, collaborating, and turning ideas into positive change.",
     "order": 11,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "yasmeen-qaddadeh.webp",
+    "width": 683,
+    "height": 854,
     "links": {
       "linkedin": "https://www.linkedin.com/in/yasmeen-qaddadeh-07b29b354"
     }
@@ -156,9 +156,9 @@
     "team": "member-development",
     "bio": "Computer Information Systems student passionate about software engineering, problem-solving, and continuous learning. Eager to develop technical skills, collaborate with others, and build meaningful solutions.",
     "order": 12,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "mohammad-altanieb.webp",
+    "width": 245,
+    "height": 306,
     "links": {
       "linkedin": "https://www.linkedin.com/in/mohammad-altanieb-b28095389"
     }
@@ -170,9 +170,9 @@
     "team": "marketing",
     "bio": "Dentistry student who’s passionate about marketing, content creation, and social media. Bringing creativity, ambition and curiosity for new opportunities and connections.",
     "order": 13,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "saja-malkawi.webp",
+    "width": 527,
+    "height": 659,
     "links": {
       "linkedin": "https://www.linkedin.com/in/saja-malkawi-8a004740b"
     }
@@ -184,9 +184,9 @@
     "team": "public-relations",
     "bio": "I am a Clinical Psychology student and Public Relations Leader, passionate about communication, leadership, and making a positive impact.",
     "order": 14,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "maria-fakhouri.webp",
+    "width": 516,
+    "height": 644,
     "links": {
       "linkedin": "https://www.linkedin.com/in/maria-fakhouri-658a32333"
     }
@@ -198,9 +198,9 @@
     "team": "public-relations",
     "bio": "AI student who’s curious about how things work, loves trying new things, enjoys a good challenge, and is always up for learning something new.",
     "order": 15,
-    "photo": "",
-    "width": null,
-    "height": null,
+    "photo": "layan-alfakhoury.webp",
+    "width": 718,
+    "height": 897,
     "links": {
       "linkedin": "https://www.linkedin.com/in/layan-alfakhoury"
     }
