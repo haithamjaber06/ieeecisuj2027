@@ -63,7 +63,7 @@ Change the files in `content/`, not the code. Workshops, team moments and most p
 
 ## The join form
 
-The form on `/join` sends its answers to a Google Form in the chapter's account, and they arrive in the "Join applications" Sheet.
+The form on `/join` sends its answers to the Google Form "Website: Join applications", and they arrive in the "Join applications" Sheet.
 
 - **Open or close applications:** set `join.open` in `content/site.json` to `true` or `false`. When closed, the page says so and shows the social links.
 - **Checks:** Google can't tell our page when it refuses an answer, so `components/JoinForm/rules.js` checks every answer first. In the Google Form, keep every question as optional plain text, with no sign-in. Otherwise answers can get lost without anyone noticing.
