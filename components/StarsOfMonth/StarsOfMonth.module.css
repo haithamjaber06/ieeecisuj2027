@@ -132,6 +132,33 @@
   line-height: 1.4;
 }
 
+/* The leader of the month: a green card */
+.leader .face {
+  background: linear-gradient(160deg, var(--ink), var(--live) 75%);
+  box-shadow: 0 0 0 1px var(--live), 0 0 40px -8px var(--live);
+}
+
+.leader .corner,
+.leader .team {
+  color: var(--box-ink);
+}
+
+.leader .photo {
+  border-color: var(--box-ink);
+}
+
+.tag {
+  width: fit-content;
+  margin-bottom: 8px;
+  padding: 4px 8px 2px;
+  background: var(--box-ink);
+  color: var(--live);
+  font-family: var(--display);
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
 .cover {
   position: absolute;
   inset: 0;

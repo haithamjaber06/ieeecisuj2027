@@ -34,6 +34,60 @@
   color: var(--on-sky);
 }
 
+/* The leader of the month */
+.winner,
+.winner[data-open] {
+  border-color: var(--live);
+  box-shadow: 0 0 34px -8px var(--live);
+}
+
+.winner .number {
+  top: 44px;
+  color: var(--live);
+  transition: top 0.3s;
+}
+
+/* The ribbon is gone while the card is open, so the number moves up, clear of the text */
+.winner[data-open] .number {
+  top: 10px;
+}
+
+.ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px 6px;
+  background: var(--live);
+  color: var(--bg);
+  font-family: var(--display);
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.ribbon b {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.ribbon span {
+  font-size: 13px;
+}
+
+.winner .name span {
+  background: var(--live);
+}
+
+.reason {
+  margin-bottom: 8px;
+  color: var(--live);
+  font-weight: 600;
+}
+
 .name {
   position: absolute;
   right: 10px;

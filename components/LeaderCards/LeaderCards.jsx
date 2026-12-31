@@ -30,7 +30,7 @@ export default function LeaderCards({ leaders }) {
       </div>
       <ul className={styles.row}>
         {leaders.map((leader, i) => (
-          <li key={i}>
+          <li key={i} className={leader.award && styles.winner}>
             <PersonCard person={leader} index={i} text={leader.bio} />
           </li>
         ))}

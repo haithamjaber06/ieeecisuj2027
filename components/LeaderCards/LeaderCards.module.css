@@ -47,6 +47,11 @@
   margin-top: 18px;
 }
 
+/* The leader of the month: a slightly bigger card */
+.row .winner {
+  flex-basis: 240px;
+}
+
 @media (max-width: 900px) {
   .head {
     grid-template-columns: 1fr;
@@ -65,5 +70,11 @@
 
   .row li:nth-child(even) {
     margin-top: 12px;
+  }
+
+  /* On phones it gets a line of its own, so the other cards stay in pairs */
+  .row .winner {
+    flex: 0 0 240px;
+    margin: 0 calc(50% - 120px) 8px;
   }
 }
