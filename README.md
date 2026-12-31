@@ -39,7 +39,7 @@ Change the files in `content/`, not the code. Workshops, team moments and most p
 
 | File | What it holds |
 |---|---|
-| `site.json` | Email, year, social links, join form settings. An empty link hides its icon |
+| `site.json` | Email, year, social links, join form settings (see "The join form"). An empty link hides its icon |
 | `people.json` | The advisor, committee and leaders. `group` is `advisor` (one person), `committee` or `leader`; leaders also need a `team` |
 | `webmaster.json` | "Behind the website" at the end of every page. The next web master changes the name, bio, photo and `led` list here |
 | `teams.json` | The eight teams, one per layer of the chip on Home, so there must be exactly eight. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` |
@@ -60,6 +60,15 @@ Change the files in `content/`, not the code. Workshops, team moments and most p
 - People are shown by `order`, lowest first.
 - Events and workshops are sorted by `firstDay` (like `2026-10-01`). It isn't shown on the site; `date` is.
 - A leader or star with a wrong team `id` stops the build and tells you which file to fix.
+
+## The join form
+
+The form on `/join` sends its answers to a Google Form in the chapter's account, and they arrive in the "Join applications" Sheet.
+
+- **Open or close applications:** set `join.open` in `content/site.json` to `true` or `false`. When closed, the page says so and shows the social links.
+- **Checks:** Google can't tell our page when it refuses an answer, so `components/JoinForm/rules.js` checks every answer first. In the Google Form, keep every question as optional plain text, with no sign-in. Otherwise answers can get lost without anyone noticing.
+- **Questions:** don't delete questions from the Google Form. Each one has a number (like `entry.123`) saved under `join.fields`.
+- **After any change,** send a test application and check that it reaches the Sheet.
 
 ## Make a change
 
