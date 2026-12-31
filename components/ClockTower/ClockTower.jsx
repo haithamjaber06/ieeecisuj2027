@@ -32,6 +32,9 @@ export default function ClockTower() {
   return (
     <figure className={styles.tower}>
       <div className={styles.frame}>
+        {/* EID, the mascot, leans out from behind the tower. He comes first, so the tower covers part of him. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className={styles.eid} src="/images/eid-standing.webp" alt="" width={279} height={440} decoding="async" />
         {/* An SVG needs no image optimization, so a normal <img> is enough. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
