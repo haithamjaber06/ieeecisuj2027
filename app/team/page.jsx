@@ -1,10 +1,12 @@
 import Advisor from "@/components/Advisor/Advisor";
 import CommitteeSlides from "@/components/CommitteeSlides/CommitteeSlides";
+import JoinArea, { joinLead } from "@/components/JoinArea/JoinArea";
+import JoinBadge from "@/components/JoinBadge/JoinBadge";
 import JoinBenefits from "@/components/JoinBenefits/JoinBenefits";
 import LeaderCards from "@/components/LeaderCards/LeaderCards";
 import PageHead from "@/components/PageHead/PageHead";
 import StarsOfMonth from "@/components/StarsOfMonth/StarsOfMonth";
-import { advisor, committee, leaders, stars } from "@/lib/content";
+import { advisor, committee, leaders, site, stars } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
@@ -27,7 +29,9 @@ export default function TeamPage() {
       {leaders.length > 0 && <LeaderCards leaders={leaders} />}
       <StarsOfMonth stars={stars} />
       <JoinBenefits />
-      {/* The "Wanted: you." badge panel goes here (Join step) */}
+      <JoinBadge year={site.year} lead={joinLead}>
+        <JoinArea />
+      </JoinBadge>
     </div>
   );
 }
