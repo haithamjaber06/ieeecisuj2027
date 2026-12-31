@@ -10,6 +10,18 @@
   aspect-ratio: 300 / 660;
 }
 
+/* EID stands behind the tower's base and leans to the right */
+.eid {
+  position: absolute;
+  bottom: 9%;
+  left: 44.5%;
+  width: 48%;
+  height: auto;
+  filter: drop-shadow(0 0 10px rgba(79, 195, 247, 0.35));
+  transform: rotate(15deg);
+  transform-origin: 50% 100%;
+}
+
 /* The picture is bigger than the frame because of the glow around the tower.
    These numbers put it exactly behind the clocks. */
 .picture {

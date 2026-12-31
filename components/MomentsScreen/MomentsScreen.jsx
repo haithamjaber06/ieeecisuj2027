@@ -53,6 +53,9 @@ export default function MomentsScreen({ moments }) {
             </span>
           </div>
         </div>
+        {/* EID, the mascot, takes a photo of the screen. Decoration only, so alt is empty. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className={styles.eid} src="/images/eid-camera.webp" alt="" width={447} height={800} loading="lazy" decoding="async" />
         <div className={styles.stand} aria-hidden="true">
           <div className={styles.plate} />
           <div className={styles.pole}>

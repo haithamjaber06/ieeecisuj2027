@@ -1,0 +1,37 @@
+/* EID sits on the line under the title */
+.top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.intro {
+  padding-bottom: 48px;
+}
+
+.eid {
+  flex: none;
+  width: clamp(200px, 22vw, 270px);
+  height: auto;
+  filter: drop-shadow(0 0 14px rgba(79, 195, 247, 0.25));
+  margin-top: 56px;
+}
+
+@media (max-width: 700px) {
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .intro {
+    padding-bottom: 0;
+  }
+
+  .eid {
+    align-self: center;
+    margin-top: 32px;
+  }
+}
