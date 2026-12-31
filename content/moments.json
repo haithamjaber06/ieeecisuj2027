@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "title": "IEEE Day 2026",
+    "date": "",
+    "photo": "ieee-day-2026.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "title": "Quill the robot at AI Expo",
+    "date": "2026-10-03",
+    "photo": "ai-expo-quill.webp",
+    "width": 1600,
+    "height": 900
+  },
+  { 
+    "title": "Arab Bank at AI Expo",
+    "date": "2026-10-03",
+    "photo": "ai-expo-robot-arms.webp",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "title": "Arduino workshop",
+    "date": "",
+    "photo": "arduino-workshop.webp",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "title": "Getting Started With Research workshop",
+    "date": "2025-11-14",
+    "photo": "research-workshop.webp",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "title": "Field visit to SmartCell",
+    "date": "",
+    "photo": "smartcell-visit.webp",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "title": "A birthday in the team",
+    "date": "",
+    "photo": "birthday.webp",
+    "width": 1600,
+    "height": 1200
+  }
+]

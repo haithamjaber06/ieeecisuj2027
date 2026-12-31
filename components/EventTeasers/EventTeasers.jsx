@@ -12,8 +12,8 @@ export default function EventTeasers({ events }) {
         {events.slice(0, 2).map((event, i) => (
           <li key={event.id}>
             <article className={styles.card}>
-              {/* The first photo in events.json. The text already says what it is, so alt is empty. */}
-              <Photo photo={event.photos[0] ?? { src: "" }} alt="" seed={11 + i * 13} />
+              {/* "homePhoto" in events.json, or else the first photo. The text already says what it is, so alt is empty. */}
+              <Photo photo={event.photos.find((p) => p.photo === event.homePhoto) ?? event.photos[0] ?? { src: "" }} alt="" seed={11 + i * 13} />
               <div className={styles.text}>
                 <p className={`mono ${styles.date}`}>{event.date}</p>
                 <h3>{event.name}</h3>
