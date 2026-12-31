@@ -44,7 +44,7 @@ Change the files in `content/`, not the code. People, stars, workshops, team mom
 | `webmaster.json` | "Behind the website" at the end of every page. The next web master changes the name, bio, photo and `led` list here |
 | `teams.json` | The eight teams, one per layer of the chip on Home, so there must be exactly eight. Other files use a team's `id`. Don't type names here: the "Led by" lines come from `people.json` |
 | `stars.json` | Stars of the Month, on Home and Team. An empty `people` list hides the section |
-| `events.json` | Big events. Each has a `partners` or a `programme` list |
+| `events.json` | Big events. Each has a `partners` or a `programme` list. An optional `highlight` (`label`, `title`, `text`, `points`) shows a big part of the event above the photos, like the AI Research Contest |
 | `honours.json` | Awards. `shortTitle` is the name under the icon, `icon` is `code`, `ribbon` or `calendar`. `raised` marks the largest icon, which shows first |
 | `partners.json` | `showIn` lists where a partner appears: `main` (a card, which also needs `category` and `text`), `expo` and `week` (the logo grids). A partner can be in several. The grids show every partner and grow by themselves |
 | `timeline.json` | "Earlier events" on the Events page, with one photo each (in `public/photos/events/`) |

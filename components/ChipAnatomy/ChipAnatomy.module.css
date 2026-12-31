@@ -44,6 +44,7 @@
 }
 
 .module {
+  align-self: stretch; /* the two cards in a row are equally tall */
   min-width: 0;
 }
 
@@ -68,6 +69,7 @@
 }
 
 .card {
+  height: 100%;
   padding: 24px 24px 26px;
   border: 1px solid var(--rule);
   border-radius: 10px;

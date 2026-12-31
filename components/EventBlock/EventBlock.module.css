@@ -43,6 +43,53 @@
   font-size: 14px;
 }
 
+/* A big part of the event with its own title, such as the AI Research Contest */
+.highlight {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px 56px;
+  align-items: center;
+  margin-bottom: 36px;
+  padding: 36px;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--sky);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.highlight h3 {
+  margin: 10px 0 14px;
+  font-family: var(--display);
+  font-size: clamp(52px, 6vw, 88px);
+  font-weight: 400;
+  line-height: 0.92;
+}
+
+.highlight ul {
+  display: grid;
+  gap: 18px;
+  list-style: none;
+}
+
+.highlight li + li {
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+}
+
+.highlight h4 {
+  color: var(--sky);
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+}
+
+.highlight li p {
+  color: var(--soft);
+  font-size: 15px;
+}
+
 /* One large photo on the left, four small ones on the right */
 .photos {
   display: grid;
@@ -99,12 +146,17 @@
 
 @media (max-width: 900px) {
   .head,
+  .highlight,
   .foot {
     grid-template-columns: 1fr;
   }
 
   .head {
     gap: 28px;
+  }
+
+  .highlight {
+    padding: 26px 22px;
   }
 
   .photos {

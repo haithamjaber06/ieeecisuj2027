@@ -4,10 +4,10 @@
     "name": "AI Expo",
     "firstDay": "2026-10-01",
     "date": "1 & 3 October 2026",
-    "text": "Two days that brought students and partner companies together. Organised and run entirely by IEEE CIS UJ.",
+    "text": "Two days that brought students, researchers and industry leaders together, organised and run entirely by IEEE CIS UJ. The competition tracks judged 23 AI projects and 9 research papers, alongside seven featured speakers, panels, a hot seat, three workshops and an exhibition.",
     "stats": [
       {
-        "value": "600",
+        "value": "500+",
         "label": "Attendees"
       },
       {
@@ -15,6 +15,25 @@
         "label": "Partners"
       }
     ],
+    "highlight": {
+      "label": "Part of AI Expo",
+      "title": "AI Research Contest",
+      "text": "An eight-month programme, from February to September, that took university students across Jordan from a first idea to original AI research.",
+      "points": [
+        {
+          "title": "Nationwide",
+          "text": "Open to university students across Jordan, working in teams."
+        },
+        {
+          "title": "Mentored",
+          "text": "Expert guidance and workshops, from the first proposal to a full IEEE-format paper."
+        },
+        {
+          "title": "Two tracks",
+          "text": "Applied AI and Theoretical AI, with awards such as Best Social Impact and Best Technical Implementation."
+        }
+      ]
+    },
     "photos": [
       {
         "caption": "",
@@ -59,10 +78,10 @@
     "name": "AI Week",
     "firstDay": "2025-09-14",
     "date": "14–18 September 2025",
-    "text": "Five days of workshops, expert sessions and panels.",
+    "text": "Five days that connected academic AI theory with real-world applications. Expert-led workshops covered prompt engineering, voice agents and computer vision, and 50 teams built AI prototypes in a 48-hour hackathon. It closed with Congress Day at Signia by Hilton: keynotes, the “Humans & AI” panel and 9+ industry experts.",
     "stats": [
       {
-        "value": "350",
+        "value": "450+",
         "label": "Attendees"
       },
       {
@@ -104,8 +123,10 @@
     ],
     "programme": [
       "Workshops",
-      "Expert sessions",
-      "Panels"
+      "48-hour hackathon",
+      "Congress Day",
+      "Keynotes",
+      "“Humans & AI” panel"
     ]
   }
 ]

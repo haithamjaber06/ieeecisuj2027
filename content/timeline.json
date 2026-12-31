@@ -1,5 +1,25 @@
 [
   {
+    "id": "ramadan-iftar-2026",
+    "name": "Ramadan Iftar 2026",
+    "firstDay": "2026-03-07",
+    "date": "7 March 2026",
+    "text": "Volunteers hosted an iftar for orphaned children, with group games, colouring, bracelet and lantern making, and gifts to end the evening.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "id": "ieee-day-2025",
+    "name": "IEEE Day",
+    "firstDay": "2025-11-20",
+    "date": "20 November 2025",
+    "text": "An interactive “Spin & Win” booth welcomed students with AI image guessing, speed-typing challenges and a networking corner.",
+    "photo": "",
+    "width": null,
+    "height": null
+  },
+  {
     "id": "uj-hackathon-2024",
     "name": "UJ Hackathon 2024",
     "firstDay": "2024-11-23",

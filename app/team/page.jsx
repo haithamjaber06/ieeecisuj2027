@@ -1,6 +1,6 @@
 import Advisor from "@/components/Advisor/Advisor";
 import CommitteeSlides from "@/components/CommitteeSlides/CommitteeSlides";
-import JoinSteps from "@/components/JoinSteps/JoinSteps";
+import JoinBenefits from "@/components/JoinBenefits/JoinBenefits";
 import LeaderCards from "@/components/LeaderCards/LeaderCards";
 import PageHead from "@/components/PageHead/PageHead";
 import StarsOfMonth from "@/components/StarsOfMonth/StarsOfMonth";
@@ -26,7 +26,7 @@ export default function TeamPage() {
       )}
       {leaders.length > 0 && <LeaderCards leaders={leaders} />}
       <StarsOfMonth stars={stars} />
-      <JoinSteps />
+      <JoinBenefits />
       {/* The "Wanted: you." badge panel goes here (Join step) */}
     </div>
   );
