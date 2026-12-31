@@ -22,12 +22,13 @@
   --w: 60cqw;
   --h: 30cqw;
   --d: 52cqw;
+  --turn: -36deg;
   position: absolute;
   top: 60%;
   left: 50%;
   width: var(--w);
   height: var(--h);
-  transform: translate(-50%, -50%) rotateX(-22deg) rotateY(-36deg);
+  transform: translate(-50%, -50%) rotateX(-22deg) rotateY(var(--turn));
   transform-style: preserve-3d;
 }
 
@@ -99,7 +100,7 @@ button.front:hover {
   left: 50%;
   width: auto;
   max-width: none;
-  height: 40cqw;
+  height: calc(var(--h) * 1.333);
   transform: translate(-50%, -50%) translateZ(0.5px) scale(0.5);
 }
 
@@ -484,6 +485,20 @@ button.folder[data-place="after"]:is(:hover, :focus-visible) {
 .cardFoot button:hover {
   border-color: var(--sky);
   color: var(--sky);
+}
+
+/* On phones the box is bigger and turned more, so each folder is wide enough to tap */
+@media (max-width: 480px) {
+  .stage {
+    aspect-ratio: 1 / 1.08;
+  }
+
+  .box {
+    --w: 72cqw;
+    --h: 36cqw;
+    --d: 62cqw;
+    --turn: -44deg;
+  }
 }
 
 /* Keeps the folder count and the button on one line on small phones */
