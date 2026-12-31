@@ -9,13 +9,17 @@
     "youtube": ""
   },
   "join": {
-    "tracks": [
-      "Machine learning",
-      "Deep learning",
-      "LLMs & NLP",
-      "Computer vision",
-      "Events & media"
-    ],
-    "endpoint": ""
+    "open": true,
+    "formId": "1FAIpQLSdZLmVz_z0GkvqCy9mwKvcV_oAfoGIIq3KxVu3PkvbRdcLIaQ",
+    "fields": {
+      "name": "entry.297550357",
+      "email": "entry.1157988918",
+      "phone": "entry.742884732",
+      "major": "entry.408556548",
+      "year": "entry.1247184558",
+      "team": "entry.1191254403",
+      "why": "entry.305229287",
+      "skill": "entry.888414625"
+    }
   }
 }

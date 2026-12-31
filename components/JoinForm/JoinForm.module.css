@@ -1,0 +1,201 @@
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 20px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.field {
+  min-width: 0;
+  border: 0;
+}
+
+.field label,
+.field legend {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* 16px text stops iPhones from zooming in when a question is tapped */
+.field :is(input:not([type="radio"]), select, textarea) {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  border: 1px solid var(--deep);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font: 16px var(--body);
+}
+
+.field textarea {
+  display: block;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.field ::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.field :is(input, select, textarea):focus {
+  border-color: var(--sky);
+}
+
+.field :is(input, select, textarea)[aria-invalid="true"] {
+  border: 2px solid var(--ink);
+}
+
+.problem {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.problem::before {
+  content: "!";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+}
+
+/* ---------- The skill question ---------- */
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.choices label {
+  position: relative;
+  margin: 0;
+}
+
+.choices input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choices span {
+  display: block;
+  padding: 12px 18px;
+  border: 1px solid var(--deep);
+  border-radius: 999px;
+  font-size: 15px;
+}
+
+.choices input:checked + span {
+  border-color: var(--sky);
+  background: var(--sky);
+  color: var(--on-sky);
+}
+
+.choices input:focus-visible + span {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.field .skill {
+  margin-top: 18px;
+}
+
+.trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* ---------- The button ---------- */
+.end {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+
+.end button[aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.privacy {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.failed {
+  font-weight: 600;
+}
+
+/* ---------- After sending ---------- */
+.sent {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  border: 1px solid var(--live);
+  border-radius: 16px;
+  background: var(--panel);
+  text-align: center;
+  scroll-margin-top: 100px;
+}
+
+.sent:focus {
+  outline: none;
+}
+
+.sent svg {
+  width: 52px;
+  height: 52px;
+  color: var(--live);
+}
+
+.sent h2 {
+  font-family: var(--display);
+  font-size: clamp(36px, 6vw, 52px);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+
+.sent p {
+  color: var(--soft);
+}
+
+.sent a {
+  color: var(--sky);
+}
+
+@media (max-width: 700px) {
+  .form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .end button {
+    width: 100%;
+  }
+}
