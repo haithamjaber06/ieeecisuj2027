@@ -9,7 +9,7 @@ function countMore(event) {
   return more > 0 ? more : 0;
 }
 
-// One event: name, numbers, photos (the first one is large), then its partners or programme.
+// One event: name, numbers, an optional highlight, photos (the first one is large), then its partners or programme.
 // - seed: any number; it changes the drawings shown for missing photos
 export default function EventBlock({ event, seed }) {
   const list = event.partners ?? event.programme ?? [];
@@ -34,6 +34,24 @@ export default function EventBlock({ event, seed }) {
           ))}
         </dl>
       </div>
+
+      {event.highlight && (
+        <section className={styles.highlight} aria-labelledby={`${event.id}-highlight`}>
+          <div>
+            <p className="kicker">{event.highlight.label}</p>
+            <h3 id={`${event.id}-highlight`}>{event.highlight.title}</h3>
+            <p className={styles.text}>{event.highlight.text}</p>
+          </div>
+          <ul>
+            {event.highlight.points.map((point) => (
+              <li key={point.title}>
+                <h4>{point.title}</h4>
+                <p>{point.text}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {event.photos.length > 0 && (
         <div className={styles.photos}>

@@ -34,5 +34,77 @@
     "logo": "",
     "width": null,
     "height": null
+  },
+  {
+    "name": "ProgressSoft",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "MyThings",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "JAMMA",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "SHAI AI",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Quill",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "Hologram World",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "UJ Innovation Center",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
+  },
+  {
+    "name": "IEEE Jordan Section",
+    "showIn": [
+      "week"
+    ],
+    "logo": "",
+    "width": null,
+    "height": null
   }
 ]
