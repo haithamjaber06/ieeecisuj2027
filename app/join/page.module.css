@@ -29,14 +29,6 @@
   padding: 56px 0 96px;
 }
 
-.socials {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-  list-style: none;
-}
-
 @media (max-width: 700px) {
   .top {
     flex-direction: column;
