@@ -461,6 +461,7 @@ button.folder[data-place="after"]:is(:hover, :focus-visible) {
   justify-content: space-between;
   gap: 16px;
   padding-top: 24px;
+  white-space: nowrap;
 }
 
 .cardFoot span {
@@ -483,6 +484,23 @@ button.folder[data-place="after"]:is(:hover, :focus-visible) {
 .cardFoot button:hover {
   border-color: var(--sky);
   color: var(--sky);
+}
+
+/* Keeps the folder count and the button on one line on small phones */
+@media (max-width: 420px) {
+  .cardFoot {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .cardFoot span,
+  .cardFoot button {
+    letter-spacing: 0.04em;
+  }
+
+  .cardFoot button {
+    padding: 10px 12px;
+  }
 }
 
 @keyframes pulse {

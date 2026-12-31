@@ -1,1 +1,202 @@
-[]
+[
+  {
+    "id": "beyond-detection",
+    "title": "Beyond Detection",
+    "category": "NLP & LLMs",
+    "firstDay": "2022-12-29",
+    "date": "29 December 2022",
+    "description": "Dr. Harald Singer introduced developers and researchers to speech recognition beyond voice detection, including multilingual audio processing and interpreting meaning and emotion."
+  },
+  {
+    "id": "skill-spark-linkedin",
+    "title": "Skill Spark LinkedIn",
+    "category": "Career skills",
+    "firstDay": "2023-01-12",
+    "date": "12 January 2023",
+    "description": "Abdel Rahman AlSabbagh taught students and job seekers how to build a LinkedIn profile, expand their network and use the platform to explore opportunities."
+  },
+  {
+    "id": "skill-spark-creative-thinking",
+    "title": "Skill Spark Creative Thinking",
+    "category": "Career skills",
+    "firstDay": "2023-04-09",
+    "date": "9 April 2023",
+    "description": "Subhi Abdalla helped participants approach problems from different perspectives, generate alternatives and use structured reasoning to choose among possible solutions."
+  },
+  {
+    "id": "data-preparation-course",
+    "title": "Data Preparation Course",
+    "category": "Machine learning & data",
+    "firstDay": "2023-05-10",
+    "date": "10 May 2023",
+    "description": "Basel Husam guided data science learners through exploring raw datasets, addressing missing values and outliers, and preparing features for machine learning."
+  },
+  {
+    "id": "skill-spark-cv",
+    "title": "Skill Spark CV",
+    "category": "Career skills",
+    "firstDay": "2023-05-16",
+    "date": "16 May 2023",
+    "description": "Sundos Alshoubaki showed job seekers how to structure a CV, highlight transferable skills and describe achievements in language relevant to a specific role."
+  },
+  {
+    "id": "python-course",
+    "title": "Python Course",
+    "category": "AI & programming basics",
+    "firstDay": "2023-05-20",
+    "date": "20 May 2023",
+    "description": "New programmers practiced Python variables, conditions, loops and functions before using classes and objects to organize their own programs."
+  },
+  {
+    "id": "ai-and-matlab-summary",
+    "title": "AI & MATLAB Summary",
+    "category": "Machine learning & data",
+    "firstDay": "2023-06-24",
+    "date": "24 June 2023",
+    "description": "A MathWorks technical manager guided AI learners through preparing data, training models and visualizing predictions in MATLAB, with examples from image and signal processing."
+  },
+  {
+    "id": "arduino-course",
+    "title": "Arduino Course",
+    "category": "Robotics & hardware",
+    "firstDay": "2023-07-15",
+    "date": "15 July 2023",
+    "description": "Muhammad Samara taught electronics learners to design circuits, program Arduino boards and connect sensors and motors for projects such as home automation."
+  },
+  {
+    "id": "linkedin-mastery",
+    "title": "LinkedIn Mastery",
+    "category": "Career skills",
+    "firstDay": "2023-12-08",
+    "date": "8 December 2023",
+    "description": "Saleem Bustami showed job seekers how to improve profile visibility, share relevant work and build professional relationships through LinkedIn."
+  },
+  {
+    "id": "building-a-successful-career-in-ai-workshop",
+    "title": "Building a successful career in AI Workshop",
+    "category": "Career skills",
+    "firstDay": "2024-11-14",
+    "date": "14 November 2024",
+    "description": "Students preparing for AI roles practiced technical interviews and learned how to select portfolio projects that demonstrate their skills to employers."
+  },
+  {
+    "id": "microcontrollers-unleashed-workshop",
+    "title": "Microcontrollers Unleashed Workshop",
+    "category": "Robotics & hardware",
+    "firstDay": "2025-01-04",
+    "date": "4 January 2025",
+    "description": "Engineering students and hobbyists explored Arduino, ESP and Raspberry Pi platforms, connecting sensors and programming control systems for simple IoT applications."
+  },
+  {
+    "id": "ai-developer-essentials-workshop",
+    "title": "AI Developer Essentials Workshop",
+    "category": "Machine learning & data",
+    "firstDay": "2025-02-11",
+    "date": "11 February 2025",
+    "description": "Ahmad Stryin introduced aspiring developers to data preparation, visualization and model evaluation, with coding exercises covering machine learning and deep learning frameworks."
+  },
+  {
+    "id": "ai-in-cybersecurity",
+    "title": "AI in Cybersecurity",
+    "category": "Machine learning & data",
+    "firstDay": "2025-03-08",
+    "date": "8 March 2025",
+    "description": "IEEE CIS and IEEE ESPRIT SBC introduced students to defensive uses of machine learning in cybersecurity, including recognizing unusual traffic and detecting malware."
+  },
+  {
+    "id": "introduction-to-ai",
+    "title": "Introduction to AI",
+    "category": "AI & programming basics",
+    "firstDay": "2025-11-01",
+    "date": "1 November 2025",
+    "description": "Students new to artificial intelligence traced its development, compared different types of AI and explored everyday applications and ways to continue learning."
+  },
+  {
+    "id": "getting-started-with-research",
+    "title": "Getting Started With Research",
+    "category": "Research",
+    "firstDay": "2025-11-14",
+    "date": "14 November 2025",
+    "description": "First-time researchers explored the stages of a study, the structure of a paper, ethical responsibilities and tools for organizing academic work."
+  },
+  {
+    "id": "arduino-robotics-kickoff",
+    "title": "Arduino Robotics KickOff",
+    "category": "Robotics & hardware",
+    "firstDay": "2025-12-07",
+    "date": "7 December 2025",
+    "description": "Beginners programmed a simulated robot in a three-hour session, testing how Arduino instructions translate into movement without needing physical components."
+  },
+  {
+    "id": "rag-deep-dive",
+    "title": "RAG Deep Dive",
+    "category": "NLP & LLMs",
+    "firstDay": "2025-12-16",
+    "date": "16 & 18 December 2025",
+    "description": "AI developers built a retrieval-augmented generation pipeline, from splitting and indexing documents to refining search queries and ranking the results."
+  },
+  {
+    "id": "llm-stack-00",
+    "title": "LLM_stack_00",
+    "category": "NLP & LLMs",
+    "firstDay": "2025-12-16",
+    "date": "16 & 18 December 2025",
+    "description": "Beginners explored how Transformers process text, then connected language models to APIs and vector databases to build automated AI workflows in n8n."
+  },
+  {
+    "id": "research-discussion",
+    "title": "Research Discussion",
+    "category": "Research",
+    "firstDay": "2025-12-28",
+    "date": "28 December 2025",
+    "description": "Students starting their first research project explored how to identify a problem, frame a focused question and plan the first steps toward publication."
+  },
+  {
+    "id": "essential-professional-skills",
+    "title": "Essential Professional Skills",
+    "category": "Career skills",
+    "firstDay": "2025-12-30",
+    "date": "30 December 2025",
+    "description": "Students learned to describe volunteer work as professional experience, strengthen their LinkedIn profiles, give feedback and communicate effectively with teammates."
+  },
+  {
+    "id": "data-preprocessing",
+    "title": "Data Preprocessing",
+    "category": "Machine learning & data",
+    "firstDay": "2026-02-14",
+    "date": "14 & 15 February 2026",
+    "description": "A two-day workshop for beginners. Day one covered cleaning and scaling data with NumPy and pandas. On day two, Nedal Al Titi showed how to plot results and test machine learning models in Google Colab with scikit-learn and PyTorch."
+  },
+  {
+    "id": "chatbots-workshop",
+    "title": "ChatBots Workshop",
+    "category": "NLP & LLMs",
+    "firstDay": "2026-02-24",
+    "date": "24 February 2026",
+    "description": "Motasem A. Karasneh introduced conversational AI learners to intents, entities and dialogue design. Participants compared rule-based and LLM chatbots and explored API integrations."
+  },
+  {
+    "id": "writing-an-ieee-research-proposal",
+    "title": "Writing an IEEE Research Proposal",
+    "category": "Research",
+    "firstDay": "2026-03-08",
+    "date": "8 March 2026",
+    "description": "Dr. Basima Elshqeirat showed students how to turn an AI idea into a testable question, choose a method and write a short IEEE research proposal."
+  },
+  {
+    "id": "build-smart-ai-agents-without-heavy-coding-workshop",
+    "title": "Build Smart AI Agents Without Heavy Coding Workshop",
+    "category": "NLP & LLMs",
+    "firstDay": "2026-04-04",
+    "date": "4 April 2026",
+    "description": "Forat Maen showed beginners how AI agents make decisions, use external tools and automate tasks through low-code workflows in n8n."
+  },
+  {
+    "id": "statistical-concepts-for-ai-research-workshop",
+    "title": "Statistical Concepts for AI Research Workshop",
+    "category": "Research",
+    "firstDay": "2026-04-16",
+    "date": "16 April 2026",
+    "description": "Arwa Bader guided students and researchers through model evaluation, statistical interpretation and ways to explain experimental results clearly in IEEE papers."
+  }
+]
