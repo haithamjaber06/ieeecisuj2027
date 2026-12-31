@@ -4,7 +4,6 @@
 export const YEARS = ["First year", "Second year", "Third year", "Fourth year", "Fifth year or later", "Graduate student"];
 export const NO_SKILL = "Not yet, here to learn";
 
-const UNIVERSITY = "ju.edu.jo";
 const DIGITS = { "٠": 0, "١": 1, "٢": 2, "٣": 3, "٤": 4, "٥": 5, "٦": 6, "٧": 7, "٨": 8, "٩": 9 };
 
 // Turns "0791234567", "+962 79 123 4567" or "٠٧٩١٢٣٤٥٦٧" into "962 79 123 4567".
@@ -22,11 +21,7 @@ export function cleanPhone(text) {
 // Each rule returns what to fix, or nothing if the answer is fine.
 const RULES = {
   name: (v) => (v.split(/\s+/).length < 2 || v.length < 5) && "Please write your first and last name.",
-  email: (v) => {
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return "Please write your full email, like abc0123456@ju.edu.jo.";
-    const domain = v.toLowerCase().split("@")[1];
-    return domain !== UNIVERSITY && !domain.endsWith(`.${UNIVERSITY}`) && `Please use your university email. It ends in @${UNIVERSITY}.`;
-  },
+  email: (v) => !/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/.test(v) && "Please write your full email, like name@example.com.",
   phone: (v) => !cleanPhone(v) && "Please check the number. It should look like 079 123 4567.",
   major: (v) => v.length < 2 && "Please write your major.",
   year: (v) => !v && "Please choose your year.",

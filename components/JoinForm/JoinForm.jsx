@@ -125,8 +125,8 @@ export default function JoinForm({ teams, google, instagram }) {
         {problem("name")}
       </div>
       <div className={styles.field}>
-        <label htmlFor="join-email">University email</label>
-        <input {...field("email")} type="email" autoComplete="email" placeholder="abc0123456@ju.edu.jo" maxLength={100} required />
+        <label htmlFor="join-email">Email</label>
+        <input {...field("email")} type="email" autoComplete="email" placeholder="name@example.com" maxLength={100} required />
         {problem("email")}
       </div>
       <div className={styles.field}>
